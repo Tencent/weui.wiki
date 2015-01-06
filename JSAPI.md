@@ -378,10 +378,10 @@ WeixinJSBridge.invoke('openLocation',{
 
 ### 监听分享按钮的"发送给朋友"按钮的点击事件
 ```javascript
-WeixinJSBridge.on("menu:share:appmessage", callback);
+WeixinJSBridge.on("menu:share:appmessage", callback); // callback回调方法，如可以调用上面sendAppMessage
 ```
 
 ### 监听分享按钮的"分享到朋友圈"按钮的点击事件
 ```javascript
-WeixinJSBridge.on("menu:share:timeline", callback);
+WeixinJSBridge.on("menu:share:timeline", callback); // callback回调方法，如可以调用上面shareTimeline
 ```
