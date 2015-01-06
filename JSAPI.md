@@ -40,7 +40,7 @@ invoke的回调函数中参数err_msg的一般返回值：
 并不是所有的JS API都是开放的，大部分API还是需要通过申请权限后才能使用。权限申请请参考公众平台的wiki。
 
 
-## WeixinJSBridge API
+## WeixinJSBridge.invoke API
 
 ### hideToolbar 隐藏底部工具栏
 条件：Ver4.5+ 
@@ -373,3 +373,15 @@ WeixinJSBridge.invoke('openLocation',{
 |  err_msg  | 说明 |
 |  :--  |  :--  |
 |  open_location:invalid_coordinate  |  非法的经纬度  |
+
+## WeixinJSBridge.on API
+
+### 监听分享按钮的"发送给朋友"按钮的点击事件
+```javascript
+WeixinJSBridge.on("menu:share:appmessage", callback);
+```
+
+### 监听分享按钮的"分享到朋友圈"按钮的点击事件
+```javascript
+WeixinJSBridge.on("menu:share:timeline", callback);
+```
