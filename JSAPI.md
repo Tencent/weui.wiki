@@ -351,3 +351,25 @@ WeixinJSBridge.invoke('geoLocation', {
 - timeStamp的单位是秒
 - accesstoken 需要用 OAuth 获取的 access_token，获取 access_token的 scope 是 snsapi_base
 - 签名用的 timeStamp 和 nonceStr 要与调用 API 时用的 timeStamp 和 nonceStr 一致
+
+
+### openLocation 查看地理位置
+条件：Ver5.3+，白名单
+
+```javascript
+WeixinJSBridge.invoke('openLocation',{
+    'latitude': 23.1002775692, // 纬度，浮点数，范围为90 ~ -90
+    'longitude': 113.3246126464, // 经度，浮点数，范围为180 ~ -180
+    'name': 'TIT创意园', // 非必填，POI名称
+    'address': '广州市珠海区新港中路397号', // 非必填，地址
+    'scale': 14, // 非必填，地图缩放级别,整形值,范围从1~28
+    'infoUrl': 'http://weixin.qq.com/' // 非必填，在查看位置界面底部显示的超链接,点击可跳转
+},function(res){
+    //alert(res.err_msg);
+});
+```
+返回值：
+
+|  err_msg  | 说明 |
+|  :--  |  :--  |
+|  open_location:invalid_coordinate  |  非法的经纬度  |
