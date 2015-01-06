@@ -272,7 +272,7 @@ WeixinJSBridge.invoke('hasEmoticon',{
 ```javascript
 WeixinJSBridge.invoke('getInstallState',{
     'appid': 'wx1234567890', // 公众号appID
-    'packageUrl': 'com.tencent.news://xxx', // IOS必填，xxxx:// 开头的一个scheme，client用canOpen判断是否安装
+    'packageUrl': 'com.tencent.news://xxx', // IOS必填，xxxx:// 开头的一个scheme
     'packageName':'com.tencent.news' // android必填，包名
 },function(res){
     // alert(res.err_msg);
@@ -283,7 +283,7 @@ WeixinJSBridge.invoke('getInstallState',{
 |  err_msg  | 说明 |
 |  :--  |  :--  |
 |  missing arguments  |  缺少输入参数  |
-|  get_install_state:yes_[version]  |  已安装，其中Android会返回version，IOS不会  |
+|  get_install_state:yes_[version]  |  已安装，其中Android会返回version  |
 
 ### launch3rdApp 启动第三方app（一）
 条件：Ver5.0.4+，白名单
