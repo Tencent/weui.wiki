@@ -42,7 +42,7 @@ invoke的回调函数中参数err_msg的一般返回值：
 
 ## WeixinJSBridge.invoke API
 
-### hideToolbar 隐藏底部工具栏
+### hideOptionMenu 隐藏右上角菜单
 条件：Ver4.5+ 
 
 ```javascript
@@ -85,7 +85,6 @@ WeixinJSBridge.invoke('closeWindow',{},function(res){
 });
 ```
 
-
 ### imagePreview 图片预览接口
 条件：Ver4.2+ 
 
@@ -124,22 +123,6 @@ WeixinJSBridge.invoke('sendEmail',{
 |  send_email:sent  |  邮件发送  |
 |  send_email:failed  |  邮件发送失败  |
 
-### shareTimeline 分享到朋友圈
-条件：Ver4.2+，白名单，**需要在监听'menuitem:share:timeline'的事件里的回调方法中调用**
-
-```javascript
-WeixinJSBridge.invoke('shareTimeline',{
-    'appid': 'wx1234567890', // 公众号appID
-    'title':'title', // 分享标题
-    'desc':'desc', // 描述
-    'link':'http://www.qq.com', // 点击后连接地址
-    'img_width':550, // 图片宽度
-    'img_height':370, // 图片高度
-    'img_url': 'http://img1.gtimg.com/10/1048/104857/10485731_980x1200_0.jpg' // 分享到朋友圈的缩略图url
-},function(res){
-    //alert(res.err_msg);
-});
-```
 
 ### addContact 添加好友
 条件：Ver4.2+，白名单，Android
@@ -186,6 +169,23 @@ WeixinJSBridge.invoke('sendAppMessage',{
 |  send_app_msg:title_too_long  |  标题过长  |
 |  send_app_msg:desc_too_long  |  描述过长返回  |
 |  send_app_msg:thumb_too_large  |  缩略图过大  |
+
+### shareTimeline 分享到朋友圈
+条件：Ver4.2+，白名单，**需要在监听'menuitem:share:timeline'的事件里的回调方法中调用**
+
+```javascript
+WeixinJSBridge.invoke('shareTimeline',{
+    'appid': 'wx1234567890', // 公众号appID
+    'title':'title', // 分享标题
+    'desc':'desc', // 描述
+    'link':'http://www.qq.com', // 点击后连接地址
+    'img_width':550, // 图片宽度
+    'img_height':370, // 图片高度
+    'img_url': 'http://img1.gtimg.com/10/1048/104857/10485731_980x1200_0.jpg' // 分享到朋友圈的缩略图url
+},function(res){
+    //alert(res.err_msg);
+});
+```
 
 ### scanQRCode 扫描二维码
 条件：Ver4.2+，白名单
