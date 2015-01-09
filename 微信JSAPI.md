@@ -35,7 +35,7 @@ invoke的回调函数中参数err_msg的一般返回值：
 
 ### 关于API的权限问题：
 
-并不是所有的JS API都是开放的，大部分API还是需要通过申请权限后才能使用。权限申请请参考公众平台的wiki。
+并不是所有的JS API都是开放的，大部分API还是需要通过申请权限后才能使用。权限申请请参考[公众平台wiki](http://mp.weixin.qq.com/wiki/home/index.html)。
 
 
 ## WeixinJSBridge.invoke API
