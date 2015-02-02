@@ -383,3 +383,7 @@ WeixinJSBridge.on("menu:share:appmessage", callback); // callback回调方法，
 ```javascript
 WeixinJSBridge.on("menu:share:timeline", callback); // callback回调方法，如可以调用上面shareTimeline
 ```
+
+使用过程中如果遇到问题，欢迎在issue中提问。
+
+附录：[微信JS-SDK说明文档](http://mp.weixin.qq.com/wiki/7/aaa137b55fb2e0456bf8dd9148dd613f.html)
