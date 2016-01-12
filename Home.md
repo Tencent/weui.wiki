@@ -1,1 +1,1 @@
-Welcome to the weui wiki!
+Welcome to the WeUI wiki!
