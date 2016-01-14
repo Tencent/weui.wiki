@@ -28,4 +28,4 @@
 
   答：如果是进行功能调试，可以使用微信官方发布的调试工具 http://mp.weixin.qq.com/wiki/10/e5f772f4521da17fa0d7304f68b97d7e.html 
     
-    如果必须是调试 X5 相关的问题，可以使用 QQ 浏览器团队发布的调试工具 http://blog.qqbrowser.cc
+    如果必须调试 X5 相关的问题，可以使用 QQ 浏览器团队发布的调试工具 http://blog.qqbrowser.cc
