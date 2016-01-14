@@ -1,6 +1,8 @@
 - 问：制作 Slider/Swiper/幻灯片功能，有哪些js库推荐？
   
-  答：推荐功能强大的 https://github.com/nolimits4web/swiper ；如果仅限于移动端简单的滑动需求，可以试试 https://github.com/wechatui/swiper
+  答：推荐功能强大的 https://github.com/nolimits4web/swiper 
+
+  如果仅限于移动端简单的滑动需求，可以试试 https://github.com/wechatui/swiper
 
 ---
 
