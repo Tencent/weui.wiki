@@ -13,6 +13,10 @@ Welcome to the WeUI wiki!
 
 [微信JS-SDK说明文档](http://mp.weixin.qq.com/wiki/11/74ad127cc054f6b80759c40f77ec03db.html)
 
+### 微信web开发者工具
+
+[微信web开发者工具](http://mp.weixin.qq.com/wiki/10/e5f772f4521da17fa0d7304f68b97d7e.html)
+
 ### 微信用户属性
 
 [微信用户属性](https://github.com/weui/weui/wiki/%E5%BE%AE%E4%BF%A1%E7%94%A8%E6%88%B7%E5%B1%9E%E6%80%A7)
