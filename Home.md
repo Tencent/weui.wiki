@@ -8,3 +8,11 @@ Welcome to the WeUI wiki!
 - [Cell](https://github.com/weui/weui/wiki/Cell)
 - [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
+
+### 微信JSSDK
+
+[微信JS-SDK说明文档](http://mp.weixin.qq.com/wiki/11/74ad127cc054f6b80759c40f77ec03db.html)
+
+### 微信用户属性
+
+[微信用户属性](https://github.com/weui/weui/wiki/%E5%BE%AE%E4%BF%A1%E7%94%A8%E6%88%B7%E5%B1%9E%E6%80%A7)
