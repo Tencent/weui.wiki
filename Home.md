@@ -9,13 +9,13 @@ Welcome to the WeUI wiki!
 - [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 
-### 微信JSSDK
+### 微信 JSSDK
 
-[微信JS-SDK说明文档](http://mp.weixin.qq.com/wiki/11/74ad127cc054f6b80759c40f77ec03db.html)
+[微信 JS-SDK 说明文档](http://mp.weixin.qq.com/wiki/11/74ad127cc054f6b80759c40f77ec03db.html)
 
-### 微信web开发者工具
+### 微信 Web开发者工具
 
-[微信web开发者工具](http://mp.weixin.qq.com/wiki/10/e5f772f4521da17fa0d7304f68b97d7e.html)
+[微信 Web开发者工具](http://mp.weixin.qq.com/wiki/10/e5f772f4521da17fa0d7304f68b97d7e.html)
 
 ### 微信用户属性
 
