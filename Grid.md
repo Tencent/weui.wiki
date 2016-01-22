@@ -2,7 +2,7 @@
 
 ![](/weui/weui/raw/master/dist/example/snapshot/grid.png)
 
-```
+```html
 <div class="weui_grids">
     <a href="javascript:;" class="weui_grid">
         <div class="weui_grid_icon">
