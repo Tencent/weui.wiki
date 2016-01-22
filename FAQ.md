@@ -8,7 +8,11 @@
 
 - 问：制作单页面应用（SPA，single page application），有哪些库/路由推荐？
 
-  答：群友推荐，https://github.com/flatiron/director 或 https://github.com/zhaoda/spa 或 http://git.oschina.net/diqye/route.js
+  答：网友推荐：
+
+    - https://github.com/flatiron/director 
+    - https://github.com/zhaoda/spa
+    - http://git.oschina.net/diqye/route.js
 
 ---
 
@@ -42,3 +46,6 @@
 |//deletetbs|删除微信目录下app_tbs目录，下次进入webview界面触发tbs静默下载|
 |//settbs 1 1 1,99999999|配置微信后台服务的拉取逻辑，并非所有场景下都能立即成功|
 |//settbs 0 0 0,0|手动拉取下载X5内核|
+
+---
+
