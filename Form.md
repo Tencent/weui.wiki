@@ -1,0 +1,28 @@
+`Form`，表单，可以分成“输入型”和“选择型”两种。输入型包括单行文本（文本、数值、电话、密码等）、多行文本；选择型包括下拉选择、单选、多选、开关、日期时间等。在 WeUI 中，表单通常与 Cell 组件配合使用。
+
+### Label
+
+通常，表单字段，都需要告知用户该字段的含义，除了可以通过 `placeholder` 属性外，还可以使用 `label` ，放在表单元素左边，明确说明表单的含义。
+
+在 WeUI 中，设置 `label` 样式的类名是 `.weui_label`。为了使得存在多个表单字段居左对齐，`.weui_label` 默认设置 `label` 的宽度为 `3em` 。
+
+**注意：**开发者需要根据实际情况，根据 `label` 的文字，统一指定一个宽度。推荐文字个数不超过 4 个，超过时换行显示。
+
+### Input
+
+Input 输入框，是表单中最常见的元素，表现为单行文本输入框，可以指定输入类型为文本（text）、数值（number）、电话（tel）、密码（password）等。WebView 默认的 输入框样式不统一且不太美观，所以 WeUI 通过类名 `.weui_input` 来设置单行输入框的样式，使其更符合微信风格、体验更佳。配合 Cell 使用，示例如下：
+
+```html
+<div class="weui_cells weui_cells_form">
+    <div class="weui_cell">
+        <div class="weui_cell_hd">
+            <label class="weui_label">qq</label>
+        </div>
+        <div class="weui_cell_bd weui_cell_primary">
+            <input class="weui_input" type="tel" placeholder="请输入qq号">
+        </div>
+    </div>
+</div>
+```
+
+需要注意的是，当 Cells 内有表单元素时，需要添加 `.weui_cells_form` 类，来单独设置其他的样式。
