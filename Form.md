@@ -33,6 +33,9 @@ Input 输入框，是表单中最常见的元素，表现为单行文本输入�
 
 ### Textarea
 
+Textarea，文本域，用作输入多行文本。不同于 Input，在 WeUI 的设计中，文本域没有 `label` ，在 `placeholder` 中提示用户输入信息即可。示例如下：
+
+
 
 ### Radio
 
