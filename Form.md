@@ -13,6 +13,7 @@
 Input 输入框，是表单中最常见的元素，表现为单行文本输入框，可以指定输入类型为文本（text）、数值（number）、电话（tel）、密码（password）等。WebView 默认的 输入框样式不统一且不太美观，所以 WeUI 通过类名 `.weui_input` 来设置单行输入框的样式，使其更符合微信风格、体验更佳。配合 Cell 使用，示例如下：
 
 ```html
+<div class="weui_cells_title">表单</div>
 <div class="weui_cells weui_cells_form">
     <div class="weui_cell">
         <div class="weui_cell_hd">
@@ -25,7 +26,10 @@ Input 输入框，是表单中最常见的元素，表现为单行文本输入�
 </div>
 ```
 
-需要注意的是，当 Cells 内有表单元素时，需要添加 `.weui_cells_form` 类，来单独设置其他的样式。
+需要注意的是，当 Cells 内有表单元素时，需要添加 `.weui_cells_form` 类，来单独设置其他的样式。效果如下：
+
+![form](https://cloud.githubusercontent.com/assets/4652816/12542046/1d778d0c-c359-11e5-8674-551e88abb657.jpg)
+
 
 ### Textarea
 
