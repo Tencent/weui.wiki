@@ -33,9 +33,23 @@ Input 输入框，是表单中最常见的元素，表现为单行文本输入�
 
 ### Textarea
 
-Textarea，文本域，用作输入多行文本。不同于 Input，在 WeUI 的设计中，文本域没有 `label` ，在 `placeholder` 中提示用户输入信息即可。示例如下：
+Textarea，文本域，用作输入多行文本。不同于 Input，在 WeUI 的设计中，文本域没有 `label` ，在 `placeholder` 中提示用户输入信息即可。通常，输入多行文本时，都有字数限制，WeUI 提供了相应的样式配合使用。示例如下：
 
+```html
+<div class="weui_cells_title">意见反馈</div>
+<div class="weui_cells weui_cells_form">
+    <div class="weui_cell">
+        <div class="weui_cell_bd weui_cell_primary">
+            <textarea class="weui_textarea" placeholder="请输入意见反馈" rows="3"></textarea>
+            <div class="weui_textarea_counter"><span>0</span>/200</div>
+        </div>
+    </div>
+</div>
+```
 
+预览效果如下：
+
+![image](https://cloud.githubusercontent.com/assets/4652816/12542218/227f4554-c35b-11e5-96fa-7f195824f6c7.png)
 
 ### Radio
 
@@ -44,4 +58,3 @@ Textarea，文本域，用作输入多行文本。不同于 Input，在 WeUI 的
 ### Select
 
 ### Switch
-
