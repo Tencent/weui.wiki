@@ -35,7 +35,9 @@ Confirm，确认弹框，功能类似于浏览器自带的 confirm 和 prompt �
 <div class="weui_dialog_confirm">
     <div class="weui_mask"></div>
     <div class="weui_dialog">
-        <div class="weui_dialog_hd"><strong class="weui_dialog_title">弹窗标题</strong></div>
+        <div class="weui_dialog_hd">
+          <strong class="weui_dialog_title">弹窗标题</strong>
+        </div>
         <div class="weui_dialog_bd">自定义弹窗内容<br>...</div>
         <div class="weui_dialog_ft">
             <a href="javascript:;" class="weui_btn_dialog default">取消</a>
