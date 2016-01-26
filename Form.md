@@ -57,7 +57,36 @@ Radio，单选框，在 WeUI 的设计中，单选框列表通常是独立一组
 
 但是，在移动端页面中，`click` 事件有 300ms 左右的延时，因此会给用户造成点击反应迟钝的感觉。解决这个问题，可以使用 [fastclick](https://github.com/ftlabs/fastclick) 或 `touch/touchend` 事件来解决。
 
-需要注意的是，使用 fastclick 方案，会引发其他问题，详情见 [issus 85](https://github.com/weui/weui/issues/85)
+需要注意的是，使用 fastclick 方案，会引发其他问题，详情见 [issus 85](https://github.com/weui/weui/issues/85)。下面给出示例代码：
+
+```html
+<div class="weui_cells_title">单选列表项</div>
+<div class="weui_cells weui_cells_radio">
+    <label class="weui_cell weui_check_label" for="x11">
+        <div class="weui_cell_bd weui_cell_primary">
+            <p>cell standard</p>
+        </div>
+        <div class="weui_cell_ft">
+            <input type="radio" class="weui_check" name="radio1" id="x11">
+            <span class="weui_icon_checked"></span>
+        </div>
+    </label>
+    <label class="weui_cell weui_check_label" for="x12">
+
+        <div class="weui_cell_bd weui_cell_primary">
+            <p>cell standard</p>
+        </div>
+        <div class="weui_cell_ft">
+            <input type="radio" name="radio1" class="weui_check" id="x12" checked="checked">
+            <span class="weui_icon_checked"></span>
+        </div>
+    </label>
+</div>
+```
+
+预览效果如下：
+
+![image](https://cloud.githubusercontent.com/assets/4652816/12576200/f355745e-c44c-11e5-9b69-62e87cd15f7e.png)
 
 ### Checkbox
 
