@@ -45,4 +45,6 @@ Confirm，确认弹框，功能类似于浏览器自带的 confirm 和 prompt �
 </div>
 ```
 
-![](https://raw.githubusercontent.com/weui/weui/master/dist/example/snapshot/dialog1.png)
+预览效果如下：
+
+![image](https://cloud.githubusercontent.com/assets/4652816/12580855/e1f31506-c46d-11e5-81c1-2653cf2d3041.png)
