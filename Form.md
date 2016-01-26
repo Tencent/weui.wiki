@@ -120,7 +120,7 @@ Checkbox，复选框，与 Radio 类似，默认也是通过 `label` 标签的 `
 
 预览效果如下：
 
-
+![image](https://cloud.githubusercontent.com/assets/4652816/12576541/69063b64-c44f-11e5-93e0-cb6e4427e9c6.png)
 
 ### Select
 
