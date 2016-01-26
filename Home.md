@@ -24,3 +24,25 @@ Welcome to the WeUI wiki!
 ### 微信用户属性
 
 [微信用户属性](https://github.com/weui/weui/wiki/%E5%BE%AE%E4%BF%A1%E7%94%A8%E6%88%B7%E5%B1%9E%E6%80%A7)
+
+### CDN
+
+#### WeUI
+
+##### v0.3.0
+
+https://res.wx.qq.com/open/libs/weui/0.3.0/weui.css
+
+https://res.wx.qq.com/open/libs/weui/0.3.0/weui.min.css
+
+##### v0.2.3
+
+https://res.wx.qq.com/open/libs/weui/0.2.3/weui.css
+
+https://res.wx.qq.com/open/libs/weui/0.2.3/weui.min.css
+
+##### v0.2.2
+
+https://res.wx.qq.com/open/libs/weui/0.2.2/weui.css
+
+https://res.wx.qq.com/open/libs/weui/0.2.2/weui.min.css
