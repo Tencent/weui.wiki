@@ -53,7 +53,7 @@ Textarea，文本域，用作输入多行文本。不同于 Input，在 WeUI 的
 
 ### Radio
 
-Radio，单选框，在 WeUI 的设计中，单选框列表通常是独立一组的，推荐左边文字，右边选中图标。默认通过 `label` 标签的 `for` 属性来关联，无需额外编写 `javascript` 代码来实现切换选中的效果。
+Radio，单选框，在 WeUI 的设计中，单选框列表通常是独立一组的，推荐左边文字，右边选中图标，用户只能选择其中一个选项。默认通过 `label` 标签的 `for` 属性来关联，无需额外编写 `javascript` 代码来实现切换选中的效果。
 
 但是，在移动端页面中，`click` 事件有 300ms 左右的延时，因此会给用户造成点击反应迟钝的感觉。解决这个问题，可以使用 [fastclick](https://github.com/ftlabs/fastclick) 或 `touch/touchend` 事件来解决。
 
@@ -89,6 +89,38 @@ Radio，单选框，在 WeUI 的设计中，单选框列表通常是独立一组
 ![image](https://cloud.githubusercontent.com/assets/4652816/12576200/f355745e-c44c-11e5-9b69-62e87cd15f7e.png)
 
 ### Checkbox
+
+Checkbox，复选框，与 Radio 类似，默认也是通过 `label` 标签的 `for` 属性来关联选择。不同的是，Checkbox 允许用户同时选择多个选项，推荐选中图标放在左边。
+
+示例代码如下：
+
+```html
+<div class="weui_cells_title">复选列表项</div>
+<div class="weui_cells weui_cells_checkbox">
+    <label class="weui_cell weui_check_label" for="s11">
+        <div class="weui_cell_hd">
+            <input type="checkbox" class="weui_check" name="checkbox1" id="s11" checked="checked">
+            <i class="weui_icon_checked"></i>
+        </div>
+        <div class="weui_cell_bd weui_cell_primary">
+            <p>standard is dealt for u.</p>
+        </div>
+    </label>
+    <label class="weui_cell weui_check_label" for="s12">
+        <div class="weui_cell_hd">
+            <input type="checkbox" name="checkbox1" class="weui_check" id="s12">
+            <i class="weui_icon_checked"></i>
+        </div>
+        <div class="weui_cell_bd weui_cell_primary">
+            <p>standard is dealicient for u.</p>
+        </div>
+    </label>
+</div>
+```
+
+预览效果如下：
+
+
 
 ### Select
 
