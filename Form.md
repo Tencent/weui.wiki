@@ -53,6 +53,12 @@ Textarea，文本域，用作输入多行文本。不同于 Input，在 WeUI 的
 
 ### Radio
 
+Radio，单选框，在 WeUI 的设计中，单选框列表通常是独立一组的，推荐左边文字，右边选中图标。默认通过 `label` 标签的 `for` 属性来关联，无需额外编写 `javascript` 代码来实现切换选中的效果。
+
+但是，在移动端页面中，`click` 事件有 300ms 左右的延时，因此会给用户造成点击反应迟钝的感觉。解决这个问题，可以使用 [fastclick](https://github.com/ftlabs/fastclick) 或 `touch/touchend` 事件来解决。
+
+需要注意的是，使用 fastclick 方案，会引发其他问题，详情见 [issus 85](https://github.com/weui/weui/issues/85)
+
 ### Checkbox
 
 ### Select
