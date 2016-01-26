@@ -177,3 +177,29 @@ Select，选择框，功能与 Radio 类似，是提供一组选项，让用户�
 
 
 ### Switch
+
+Switch，开关，只有两个状态，用于让用户选择“开启”还是“关闭”。使用起来很简单，只需要给 input 标签加上 `.weui_switch` 类即可。
+
+下面是示例代码：
+
+```html
+<div class="weui_cells_title">开关</div>
+<div class="weui_cells weui_cells_form">
+  <div class="weui_cell weui_cell_switch">
+    <div class="weui_cell_hd weui_cell_primary">声音</div>
+    <div class="weui_cell_ft">
+      <input class="weui_switch" type="checkbox">
+    </div>
+  </div>
+  <div class="weui_cell weui_cell_switch">
+    <div class="weui_cell_hd weui_cell_primary">振动</div>
+    <div class="weui_cell_ft">
+      <input class="weui_switch" type="checkbox" checked>
+    </div>
+  </div>
+</div>
+```
+
+预览效果如如下：
+
+![image](https://cloud.githubusercontent.com/assets/4652816/12579344/41c516c0-c462-11e5-8a4f-55152dcb7752.png)
