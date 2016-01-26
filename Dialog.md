@@ -21,6 +21,8 @@ alert，警告弹框，功能类似于浏览器自带的 alert 弹框，用于�
 </div>
 ```
 
+预览效果如下：
+
 ![image](https://cloud.githubusercontent.com/assets/4652816/12580764/2c64ecc8-c46d-11e5-8e99-daa5fdc2c2a9.png)
 
 #### Confirm
