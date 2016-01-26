@@ -124,4 +124,56 @@ Checkbox，复选框，与 Radio 类似，默认也是通过 `label` 标签的 `
 
 ### Select
 
+Select，选择框，功能与 Radio 类似，是提供一组选项，让用户选择其中一个。不同的是，这些选项默认是隐藏起来的，当用户点击时，才会展开来让用户选择。通常是在选项较多、或选项不太重要，不需要展示出来时使用。
+
+下拉框是占据一整行，也可以配合 Input 输入框使用，下拉框放在左边，表示输入框的前缀。
+
+下面给出这两种使用方式的示例：
+
+```html
+<div class="weui_cells_title">选择</div>
+<div class="weui_cells">
+    <div class="weui_cell weui_cell_select weui_select_before">
+        <div class="weui_cell_hd">
+            <select class="weui_select" name="select2">
+                <option value="1">+86</option>
+                <option value="2">+80</option>
+                <option value="3">+84</option>
+                <option value="4">+87</option>
+            </select>
+        </div>
+        <div class="weui_cell_bd weui_cell_primary">
+            <input class="weui_input" type="tel" placeholder="请输入号码">
+        </div>
+    </div>
+</div>
+<div class="weui_cells_title">选择</div>
+<div class="weui_cells">
+    <div class="weui_cell weui_cell_select">
+        <div class="weui_cell_bd weui_cell_primary">
+            <select class="weui_select" name="select1">
+                <option selected="" value="1">微信号</option>
+                <option value="2">QQ号</option>
+                <option value="3">Email</option>
+            </select>
+        </div>
+    </div>
+    <div class="weui_cell weui_cell_select weui_select_after">
+        <div class="weui_cell_hd">
+            国家/地区
+        </div>
+        <div class="weui_cell_bd weui_cell_primary">
+            <select class="weui_select" name="select2">
+                <option value="1">中国</option>
+                <option value="2">美国</option>
+                <option value="3">英国</option>
+            </select>
+        </div>
+    </div>
+</div>
+```
+
+![image](https://cloud.githubusercontent.com/assets/4652816/12577113/4fd65df0-c453-11e5-9f4c-9d64f659b9c9.png)
+
+
 ### Switch
