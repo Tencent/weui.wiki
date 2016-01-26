@@ -10,6 +10,7 @@ Welcome to the WeUI wiki!
 - [Form](https://github.com/weui/weui/wiki/Form)
 - [Grid](https://github.com/weui/weui/wiki/Grid)
 - [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
+- [Progress](https://github.com/weui/weui/wiki/Progress)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 
 ### 微信 JSSDK
