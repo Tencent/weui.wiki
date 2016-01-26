@@ -6,6 +6,7 @@ Welcome to the WeUI wiki!
 - [Article](https://github.com/weui/weui/wiki/Article)
 - [Button](https://github.com/weui/weui/wiki/Button)
 - [Cell](https://github.com/weui/weui/wiki/Cell)
+- [Dialog](https://github.com/weui/weui/wiki/Dialog)
 - [Form](https://github.com/weui/weui/wiki/Form)
 - [Grid](https://github.com/weui/weui/wiki/Grid)
 - [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
