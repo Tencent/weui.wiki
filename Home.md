@@ -13,6 +13,11 @@ Welcome to the WeUI wiki!
 - [Progress](https://github.com/weui/weui/wiki/Progress)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 
+### 案例
+
+[诗词文学](https://github.com/weui/weui/wiki/Cases#%E8%AF%97%E8%AF%8D%E6%96%87%E5%AD%A6)
+
+
 ### 微信 JSSDK
 
 [微信 JS-SDK 说明文档](http://mp.weixin.qq.com/wiki/11/74ad127cc054f6b80759c40f77ec03db.html)
