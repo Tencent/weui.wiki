@@ -30,6 +30,10 @@ Welcome to the WeUI wiki!
 
 [微信用户属性](https://github.com/weui/weui/wiki/%E5%BE%AE%E4%BF%A1%E7%94%A8%E6%88%B7%E5%B1%9E%E6%80%A7)
 
+### FAQ
+
+[FAQ](https://github.com/weui/weui/wiki/FAQ)
+
 ### CDN
 
 #### WeUI
