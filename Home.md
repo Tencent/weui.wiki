@@ -13,6 +13,10 @@ Welcome to the WeUI wiki!
 - [Progress](https://github.com/weui/weui/wiki/Progress)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 
+### 上手示例
+
+[codepen](http://codepen.io/progrape/pens/tags/2/?selected_tag=weui)
+
 ### 案例
 
 [诗词文学](https://github.com/weui/weui/wiki/Cases#%E8%AF%97%E8%AF%8D%E6%96%87%E5%AD%A6)
