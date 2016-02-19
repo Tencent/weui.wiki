@@ -10,9 +10,9 @@ WeUI 是一套与微信原生 UI 一致的 UI 库，核心文件是 `weui.css`�
 
 |来源|地址|
 |---|----|
-| 微信官方| http://res.wx.qq.com/open/libs/weui/0.3.0/weui.css |
-|BootCDN| http://cdn.bootcss.com/weui/0.3.0/style/weui.css|
-|cdnjs|http://cdnjs.cloudflare.com/ajax/libs/weui/0.3.0/style/weui.css|
+| 微信官方| [//res.wx.qq.com/open/libs/weui/0.3.0/weui.css](//res.wx.qq.com/open/libs/weui/0.3.0/weui.css) |
+|BootCDN| [//cdn.bootcss.com/weui/0.3.0/style/weui.css](//cdn.bootcss.com/weui/0.3.0/style/weui.css)|
+|cdnjs|[//cdnjs.cloudflare.com/ajax/libs/weui/0.3.0/style/weui.css](//cdnjs.cloudflare.com/ajax/libs/weui/0.3.0/style/weui.css)|
 
 其中，0.3.0 是目前 WeUI 最新的版本号，其他版本同理。
 
