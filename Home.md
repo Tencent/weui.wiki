@@ -13,9 +13,9 @@ Welcome to the WeUI wiki!
 - [Progress](https://github.com/weui/weui/wiki/Progress)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 
-### 上手示例
+### 快速上手
 
-[codepen](http://codepen.io/progrape/pens/tags/2/?selected_tag=weui)
+[getting started](https://github.com/weui/weui/wiki/getting-started)
 
 ### 案例
 
