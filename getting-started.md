@@ -34,6 +34,7 @@ bower install --save weui
 npm install --save weui
 ```
 
+**注意：** bower、npm 依赖于 Node.js，请确保你的机器安装 Node.js 环境，安装方式参见 https://nodejs.org
 ##### 方式四
 
 可以在 https://github.com/weui/weui/releases 处，直接下载最新发布的版本。github 提供了 zip 和 tar.gz 两种格式的包，选择其中一种下载，解压后引用 `dist/style/weui.css` 文件即可。
@@ -41,6 +42,8 @@ npm install --save weui
 ##### 方式五
 
 也可以在 WeUI 的 github 主页，右上角的“Download ZIP”按钮，点击下载仓库中最新的代码，解压后使用方法同方式四。
+
+**注意：** 该方式获取的是 WeUI 最新的、未经发布的代码，可能不稳定，不推荐通过此方式获取 WeUI 用于生产环境。
 
 #### 使用
 
