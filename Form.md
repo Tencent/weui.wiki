@@ -254,3 +254,5 @@ Uploader，上传组件。图片的展示已`background-image`写在`.weui_uploa
 </div>
 ```
 预览效果如如下：
+
+![image](https://cloud.githubusercontent.com/assets/4652816/13352976/0544268c-dccc-11e5-8f2b-59a46457cd92.png)
