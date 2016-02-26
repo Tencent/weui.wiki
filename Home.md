@@ -5,6 +5,7 @@ Welcome to the WeUI wiki!
 - [ActionSheet](https://github.com/weui/weui/wiki/ActionSheet)
 - [Article](https://github.com/weui/weui/wiki/Article)
 - [Button](https://github.com/weui/weui/wiki/Button)
+- [Card](https://github.com/weui/weui/wiki/Card)
 - [Cell](https://github.com/weui/weui/wiki/Cell)
 - [Dialog](https://github.com/weui/weui/wiki/Dialog)
 - [Form](https://github.com/weui/weui/wiki/Form)
