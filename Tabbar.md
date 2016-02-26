@@ -19,7 +19,7 @@ tabbar，底部导航，通常用作 Web 应用的主界面底部导航，类似
 
 图标 `.weui_tabbar_icon` 约定尺寸为 24px * 24px ，二倍即 48px * 48px。
 
-关于 active 态，开发者根据需要，给当前激活的 `.weui_tabbar_item` 添加标示的 类名，然后控制文字颜色和图标变化。
+关于 active 态，开发者根据需要，给当前激活的 `.weui_tabbar_item` 添加标示的 `.weui_bar_item_on` 类名，然后控制文字颜色和图标变化。
 
 完整的组件代码如下：
 
@@ -29,7 +29,7 @@ tabbar，底部导航，通常用作 Web 应用的主界面底部导航，类似
 
     </div>
     <div class="weui_tabbar">
-        <a href="javascript:;" class="weui_tabbar_item">
+        <a href="javascript:;" class="weui_tabbar_item weui_bar_item_on">
             <div class="weui_tabbar_icon">
                 <img src="path/to/images/icon_nav_button.png" alt="">
             </div>
