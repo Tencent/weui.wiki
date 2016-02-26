@@ -23,8 +23,10 @@
 </div>
 ```
 
-`weui_search_cancel`和`weui_search_outer`是宽度自适应的，具体的文案可以根据需要确定。`weui_search_cancel`在搜索栏获得焦点的时候显示，在其他时间都是隐藏的。`weui_search_cancel`的显示和隐藏是通过在最顶层`weui_search_bar`添加/删除`weui_search_focusing`类来实现。
+`weui_search_cancel`和`weui_search_outer`是宽度自适应的，具体的文案可以根据需要确定。`weui_search_cancel`在搜索栏获得焦点的时候显示，在其他时间都是隐藏的。
 
-`weui_search_bar`在需要展示实时搜索的场景下可以和[Cell](https://github.com/weui/weui/wiki/Cell)结合使用，具体在demo上有展示。
+`weui_search_cancel`的显示和隐藏是通过在最顶层`weui_search_bar`添加/删除`weui_search_focusing`类来实现。
+
+`weui_search_bar`在需要展示实时搜索的场景下可以和[Cell](https://github.com/weui/weui/wiki/Cell)结合使用，在demo上有展示。
 
 **注意：** searchBar组件是从 v0.4.0 开始加入的，更旧的版本不包含该组件，请使用 v0.4.0 及以上版本的 WeUI。
