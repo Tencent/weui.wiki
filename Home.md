@@ -5,12 +5,12 @@ Welcome to the WeUI wiki!
 - [ActionSheet](https://github.com/weui/weui/wiki/ActionSheet)
 - [Article](https://github.com/weui/weui/wiki/Article)
 - [Button](https://github.com/weui/weui/wiki/Button)
-- [Panel](https://github.com/weui/weui/wiki/Panel)
 - [Cell](https://github.com/weui/weui/wiki/Cell)
 - [Dialog](https://github.com/weui/weui/wiki/Dialog)
 - [Form](https://github.com/weui/weui/wiki/Form)
 - [Grid](https://github.com/weui/weui/wiki/Grid)
 - [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
+- [Panel](https://github.com/weui/weui/wiki/Panel)
 - [Progress](https://github.com/weui/weui/wiki/Progress)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 - [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
@@ -44,6 +44,12 @@ Welcome to the WeUI wiki!
 
 #### WeUI
 
+##### v0.4.0
+
+https://res.wx.qq.com/open/libs/weui/0.4.0/weui.css
+
+https://res.wx.qq.com/open/libs/weui/0.4.0/weui.min.css
+
 ##### v0.3.0
 
 https://res.wx.qq.com/open/libs/weui/0.3.0/weui.css
@@ -55,9 +61,3 @@ https://res.wx.qq.com/open/libs/weui/0.3.0/weui.min.css
 https://res.wx.qq.com/open/libs/weui/0.2.3/weui.css
 
 https://res.wx.qq.com/open/libs/weui/0.2.3/weui.min.css
-
-##### v0.2.2
-
-https://res.wx.qq.com/open/libs/weui/0.2.2/weui.css
-
-https://res.wx.qq.com/open/libs/weui/0.2.2/weui.min.css
