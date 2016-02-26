@@ -7,19 +7,81 @@ body部分根据不同业务可自定义不同的内容。foot部分默认支持
 ![Card](https://cloud.githubusercontent.com/assets/4378939/13348818/b0944a9c-dcb0-11e5-9614-ebccaa6f387c.png)
 
 ```html
-    <div class="weui_card weui_card_access">
-            <div class="weui_card_hd">图文组合列表</div>
-            <div class="weui_card_bd">
-                <a href="javascript:void(0);" class="weui_media_box weui_media_appmsg">
-                    <div class="weui_media_hd">
-                        <img class="weui_media_appmsg_thumb" src="" alt="">
+<div class="weui_card weui_card_access">
+    <div class="weui_card_hd">图文组合列表</div>
+    <div class="weui_card_bd">
+        <a href="javascript:void(0);" class="weui_media_box weui_media_appmsg">
+            <div class="weui_media_hd">
+                <img class="weui_media_appmsg_thumb" src="" alt="">
+            </div>
+            <div class="weui_media_bd">
+                <h4 class="weui_media_title">标题一</h4>
+                <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+            </div>
+        </a>
+        <a href="javascript:void(0);" class="weui_media_box weui_media_appmsg">
+            <div class="weui_media_hd">
+                <img class="weui_media_appmsg_thumb" src="" alt="">
+            </div>
+            <div class="weui_media_bd">
+                <h4 class="weui_media_title">标题二</h4>
+                <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+            </div>
+        </a>
+    </div>
+    <a class="weui_card_ft" href="javascript:void(0);">查看更多</a>
+</div>
+```
+
+```html
+<div class="weui_card weui_card_access">
+    <div class="weui_card_hd">文字组合列表</div>
+    <div class="weui_card_bd">
+        <div class="weui_media_box weui_media_text">
+            <h4 class="weui_media_title">标题一</h4>
+            <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+        </div>
+        <div class="weui_media_box weui_media_text">
+            <h4 class="weui_media_title">标题二</h4>
+            <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+        </div>
+    </div>
+    <a href="javascript:void(0);" class="weui_card_ft">查看更多</a>
+</div>
+```
+
+```html
+<div class="weui_card">
+    <div class="weui_card_hd">小图文组合列表</div>
+    <div class="weui_card_bd">
+        <div class="weui_media_box weui_media_small_appmsg">
+            <div class="weui_cells weui_cells_access">
+                <a class="weui_cell" href="javascript:;">
+                    <div class="weui_cell_hd"><img src=""></div>
+                    <div class="weui_cell_bd weui_cell_primary">
+                        <p>文字标题</p>
                     </div>
-                    <div class="weui_media_bd">
-                        <h4 class="weui_media_title">标题一</h4>
-                        <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
-                    </div>
+                    <span class="weui_cell_ft"></span>
                 </a>
             </div>
-            <a class="weui_card_ft" href="javascript:void(0);">查看更多</a>
+        </div>
     </div>
+</div>
+```
+
+```html
+<div class="weui_card">
+    <div class="weui_card_hd">文字列表附来源</div>
+    <div class="weui_card_bd">
+        <div class="weui_media_box weui_media_text">
+            <h4 class="weui_media_title">标题一</h4>
+            <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+            <ul class="weui_media_info">
+                <li class="weui_media_info_meta">文字来源</li>
+                <li class="weui_media_info_meta">时间</li>
+                <li class="weui_media_info_meta weui_media_info_meta_extra">其它信息</li>
+            </ul>
+        </div>
+    </div>
+</div>
 ```
