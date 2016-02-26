@@ -69,7 +69,7 @@ body部分根据不同业务可自定义不同的内容。foot部分默认支持
 </div>
 ```
 
-小图文：
+小图文组合列表：
 
 ```html
 <div class="weui_card">
