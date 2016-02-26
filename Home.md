@@ -12,6 +12,7 @@ Welcome to the WeUI wiki!
 - [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
 - [Progress](https://github.com/weui/weui/wiki/Progress)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
+- [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
 
 ### 快速上手
 
