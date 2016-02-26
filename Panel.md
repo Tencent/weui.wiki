@@ -2,7 +2,7 @@ Panel`weui_panel`由head（可选）、body、foot（可选）三部分组成，
 
 body部分根据不同业务可自定义不同的内容。foot部分默认支持“查看更多”的样式，需要在`weui_panel`扩展一个`weui_panel_access`的类。
 
-![panel](https://cloud.githubusercontent.com/assets/4378939/13348818/b0944a9c-dcb0-11e5-9614-ebccaa6f387c.png)
+![Panel](https://cloud.githubusercontent.com/assets/4378939/13351269/78a62640-dcc0-11e5-9855-ee000778842c.png)
 
 图文组合列表：包括封面图、标题与描述，封面图居左，与文字垂直居中对齐，示例代码如下：
 
