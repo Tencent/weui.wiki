@@ -9,6 +9,7 @@
 - [Checkbox](#checkbox)
 - [Select](#select)
 - [Switch](#switch)
+- [Uploader](#uploader)
 
 
 ### Label
@@ -214,3 +215,42 @@ Switch，开关，只有两个状态，用于让用户选择“开启”还是�
 预览效果如如下：
 
 ![image](https://cloud.githubusercontent.com/assets/4652816/12579344/41c516c0-c462-11e5-8a4f-55152dcb7752.png)
+
+
+### Uploader
+
+Uploader，上传组件。图片的展示已`background-image`写在`.weui_uploader_file`里，默认是`background-size:cover`。上传中的状态需要为`.weui_uploader_file`添加`.weui_uploader_status`。icon或文字都可放到它的子元素`.weui_uploader_status_content`里面，它是上下左右居中。
+
+下面是示例代码：
+
+```html
+<div class="weui_cells weui_cells_form">
+    <div class="weui_cell">
+        <div class="weui_cell_bd weui_cell_primary">
+            <div class="weui_uploader">
+                <div class="weui_uploader_hd weui_cell">
+                    <div class="weui_cell_bd weui_cell_primary">图片上传</div>
+                    <div class="weui_cell_ft">0/2</div>
+                </div>
+                <div class="weui_uploader_bd">
+                    <ul class="weui_uploader_files">
+                        <li class="weui_uploader_file" style="background-image:url(...)"></li>
+                        <li class="weui_uploader_file weui_uploader_status" style="background-image:url(...)">
+                            <div class="weui_uploader_status_content">
+                                <i class="weui_icon_warn"></i>
+                            </div>
+                        </li>
+                        <li class="weui_uploader_file weui_uploader_status" style="background-image:url(...)">
+                            <div class="weui_uploader_status_content">50%</div>
+                        </li>
+                    </ul>
+                    <div class="weui_uploader_input_wrp">
+                        <input class="weui_uploader_input" type="file" accept="image/*" multiple="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+```
+预览效果如如下：
