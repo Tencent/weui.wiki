@@ -10,8 +10,10 @@ Welcome to the WeUI wiki!
 - [Form](https://github.com/weui/weui/wiki/Form)
 - [Grid](https://github.com/weui/weui/wiki/Grid)
 - [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
+- [Navbar](https://github.com/weui/weui/wiki/Navbar)
 - [Panel](https://github.com/weui/weui/wiki/Panel)
 - [Progress](https://github.com/weui/weui/wiki/Progress)
+- [Tabbar](https://github.com/weui/weui/wiki/Tabbar)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 - [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
 
