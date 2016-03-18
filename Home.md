@@ -28,7 +28,7 @@ Welcome to the WeUI wiki!
 
 ### 微信 JSSDK
 
-[微信 JS-SDK 说明文档](http://mp.weixin.qq.com/wiki/11/74ad127cc054f6b80759c40f77ec03db.html)
+[微信 JS-SDK 说明文档](http://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1421141115&token=&lang=zh_CN)
 
 ### 微信 Web开发者工具
 
