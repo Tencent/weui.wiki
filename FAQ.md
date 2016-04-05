@@ -1,5 +1,9 @@
 本 FAQ 是根据 “WeUI 交流群”中，群友咨询比较频繁的问题（不一定跟 WeUI 有关），以及群友讨论给出的解答整理的，不保证是最佳答案，仅供参考。
 
+**X5 相关问题，请移步到 http://x5.tencent.com/guide?id=2001**
+
+---
+
 - 问：制作 Slider/Swiper/幻灯片功能，有哪些js库推荐？
   
   答：推荐功能强大的 https://github.com/nolimits4web/swiper 
