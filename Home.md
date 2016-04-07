@@ -21,6 +21,10 @@ Welcome to the WeUI wiki!
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 - [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
 
+### 开发
+
+[运行项目](https://github.com/weui/weui/wiki/Develop)
+
 ### 第三方扩展
 
 [第三方扩展](https://github.com/weui/weui/wiki/Extension)
