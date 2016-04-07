@@ -1,5 +1,9 @@
 Welcome to the WeUI wiki!
 
+### 快速上手
+
+[getting started](https://github.com/weui/weui/wiki/getting-started)
+
 ### 组件列表
 
 - [ActionSheet](https://github.com/weui/weui/wiki/ActionSheet)
@@ -17,9 +21,6 @@ Welcome to the WeUI wiki!
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 - [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
 
-### 快速上手
-
-[getting started](https://github.com/weui/weui/wiki/getting-started)
 
 ### 案例
 
