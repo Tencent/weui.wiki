@@ -393,4 +393,4 @@ WeixinJSBridge.on("menu:share:timeline", callback); // callback回调方法，�
 
 使用过程中如果遇到问题，欢迎在issue中提问。
 
-附录：[微信JS-SDK说明文档](http://mp.weixin.qq.com/wiki/7/aaa137b55fb2e0456bf8dd9148dd613f.html)
+附录：[微信JS-SDK说明文档](http://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1421141115&token=&lang=zh_CN)
