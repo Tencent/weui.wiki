@@ -1,5 +1,5 @@
 # 目前微信已出新的API文档，详情请访问：
-http://mp.weixin.qq.com/wiki/7/aaa137b55fb2e0456bf8dd9148dd613f.html
+http://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1421141115&token=&lang=zh_CN
 
 
 # 以下是旧版的内容：
