@@ -2,7 +2,7 @@
 http://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1421141115&token=&lang=zh_CN
 
 
-# 以下是旧版的内容：
+# 以下内容已过时，请参考新版的文档
 
 
 ## 使用前注意事项：
