@@ -25,6 +25,10 @@ Welcome to the WeUI wiki!
 
 [运行项目](https://github.com/weui/weui/wiki/Develop)
 
+### vConsole 调试工具
+
+[vConsole](https://github.com/WechatFE/vConsole)
+
 ### 第三方扩展
 
 [第三方扩展](https://github.com/weui/weui/wiki/Extension)
