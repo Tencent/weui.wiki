@@ -59,6 +59,11 @@ Welcome to the WeUI wiki!
 ### CDN
 
 #### WeUI
+##### v0.4.1
+
+https://res.wx.qq.com/open/libs/weui/0.4.2/weui.css
+
+https://res.wx.qq.com/open/libs/weui/0.4.2/weui.min.css
 
 ##### v0.4.1
 
@@ -71,15 +76,3 @@ https://res.wx.qq.com/open/libs/weui/0.4.1/weui.min.css
 https://res.wx.qq.com/open/libs/weui/0.4.0/weui.css
 
 https://res.wx.qq.com/open/libs/weui/0.4.0/weui.min.css
-
-##### v0.3.0
-
-https://res.wx.qq.com/open/libs/weui/0.3.0/weui.css
-
-https://res.wx.qq.com/open/libs/weui/0.3.0/weui.min.css
-
-##### v0.2.3
-
-https://res.wx.qq.com/open/libs/weui/0.2.3/weui.css
-
-https://res.wx.qq.com/open/libs/weui/0.2.3/weui.min.css
