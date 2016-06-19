@@ -48,7 +48,7 @@ Welcome to the WeUI wiki!
 
 ### 微信 Web开发者工具
 
-[微信 Web开发者工具](https://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1455784140&token=&lang=zh_CN)
+[微信 Web开发者工具](http://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1455784140)
 
 ### 微信用户属性
 
