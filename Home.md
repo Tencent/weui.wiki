@@ -39,9 +39,7 @@ Welcome to the WeUI wiki!
 
 [TODO](https://github.com/progrape/todo)
 
-关注 WeUI 官方公众号，点击菜单“案例”，查看更多案例
-
-![image](https://cloud.githubusercontent.com/assets/4652816/15920302/5b6b42a4-2e4b-11e6-9839-984a1dc20380.png)
+[https://weui.io/example](https://weui.io/example)
 
 
 ### 微信 JSSDK
