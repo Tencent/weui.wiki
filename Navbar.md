@@ -5,11 +5,19 @@ Navbar，顶部 tab，当需要在页面顶部展示 tab 导航时使用，用�
 `.weui_navbar` 通常作为 `.weui_tab` 子元素、`.weui_tab_bd` 的兄弟元素一起使用。结构为：
 
 ```html
-<div class="weui_tab">
-    <div class="weui_navbar">
-        
+<div class="weui-tab">
+    <div class="weui-navbar">
+        <div class="weui-navbar__item weui-bar__item_on">
+            选项一
+        </div>
+        <div class="weui-navbar__item">
+            选项二
+        </div>
+        <div class="weui-navbar__item">
+            选项三
+        </div>
     </div>
-    <div class="weui_tab_bd">
+    <div class="weui-tab__panel">
 
     </div>
 </div>
@@ -22,22 +30,27 @@ Navbar，顶部 tab，当需要在页面顶部展示 tab 导航时使用，用�
 完整的组件代码如下：
 
 ```html
-<div class="weui_tab">
-    <div class="weui_navbar">
-        <div class="weui_navbar_item weui_bar_item_on">
-            选项一
-        </div>
-        <div class="weui_navbar_item">
-            选项二
-        </div>
-        <div class="weui_navbar_item">
-            选项三
-        </div>
-    </div>
-    <div class="weui_tab_bd">
+<div class="weui-tab">
+    <div class="weui-tab__panel">
 
+    </div>
+    <div class="weui-tabbar">
+        <a href="javascript:;" class="weui-tabbar__item weui-bar__item_on">
+            <img src="./images/icon_tabbar.png" alt="" class="weui-tabbar__icon">
+            <p class="weui-tabbar__label">微信</p>
+        </a>
+        <a href="javascript:;" class="weui-tabbar__item">
+            <img src="./images/icon_tabbar.png" alt="" class="weui-tabbar__icon">
+            <p class="weui-tabbar__label">通讯录</p>
+        </a>
+        <a href="javascript:;" class="weui-tabbar__item">
+            <img src="./images/icon_tabbar.png" alt="" class="weui-tabbar__icon">
+            <p class="weui-tabbar__label">发现</p>
+        </a>
+        <a href="javascript:;" class="weui-tabbar__item">
+            <img src="./images/icon_tabbar.png" alt="" class="weui-tabbar__icon">
+            <p class="weui-tabbar__label">我</p>
+        </a>
     </div>
 </div>
 ```
-
-**注意：** navbar 组件是从 v0.4.0 开始加入的，更旧的版本不包含该组件，请使用 v0.4.0 及以上版本的 WeUI。
