@@ -23,34 +23,6 @@ Navbar，顶部 tab，当需要在页面顶部展示 tab 导航时使用，用�
 </div>
 ```
 
-`.weui_tab` 作为外层容器，高度撑满它的父容器的高度，`.weui_tab_bd` 作为 tab 的主体内容，占据除了 `.weui_navbar` 以外的全部父容器的高度，`.weui_navbar` 则为底部的导航栏。而 `.weui_navbar_item` 为 `.weui_navbar` 的子元素，表示一个导航区，建议不超过 5 个。
+`.weui-tab` 作为外层容器，高度撑满它的父容器的高度，`.weui-tab__bd` 作为 tab 的主体内容，占据除了 `.weui-navbar` 以外的全部父容器的高度，`.weui-navbar` 则为底部的导航栏。而 `.weui-navbar__item` 为 `.weui-navbar` 的子元素，表示一个导航区，建议不超过 5 个。
 
-另外，需要给当前激活的 `.weui_navbar_item` 元素添加 `.weui_bar_item_on` 类，来标示当前高亮的条目。
-
-完整的组件代码如下：
-
-```html
-<div class="weui-tab">
-    <div class="weui-tab__panel">
-
-    </div>
-    <div class="weui-tabbar">
-        <a href="javascript:;" class="weui-tabbar__item weui-bar__item_on">
-            <img src="./images/icon_tabbar.png" alt="" class="weui-tabbar__icon">
-            <p class="weui-tabbar__label">微信</p>
-        </a>
-        <a href="javascript:;" class="weui-tabbar__item">
-            <img src="./images/icon_tabbar.png" alt="" class="weui-tabbar__icon">
-            <p class="weui-tabbar__label">通讯录</p>
-        </a>
-        <a href="javascript:;" class="weui-tabbar__item">
-            <img src="./images/icon_tabbar.png" alt="" class="weui-tabbar__icon">
-            <p class="weui-tabbar__label">发现</p>
-        </a>
-        <a href="javascript:;" class="weui-tabbar__item">
-            <img src="./images/icon_tabbar.png" alt="" class="weui-tabbar__icon">
-            <p class="weui-tabbar__label">我</p>
-        </a>
-    </div>
-</div>
-```
+另外，需要给当前激活的 `.weui-navbar__item` 元素添加 `.weui-bar__item_on` 类，来标示当前高亮的条目。
