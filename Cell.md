@@ -9,46 +9,84 @@
 带说明的列表项
 
 ```html
-<div class="weui_cells_title">带说明的列表项</div>
-<div class="weui_cells">
-    <div class="weui_cell">
-        <div class="weui_cell_bd weui_cell_primary">
+<div class="weui-cells__title">带说明的列表项</div>
+<div class="weui-cells">
+    <div class="weui-cell">
+        <div class="weui-cell__bd">
             <p>标题文字</p>
         </div>
-        <div class="weui_cell_ft">
-            说明文字
-        </div>
+        <div class="weui-cell__ft">说明文字</div>
     </div>
 </div>
-```
-
-`Cell`可根据需要进行各种自定义扩展，包括辅助说明、跳转、单选、复选等。下面以带图标、说明、跳转的列表项，其他情况可以直接参考`example`下的代码：
-
-```html
-<div class="weui_cells_title">带图标、说明、跳转的列表项</div>
-<div class="weui_cells weui_cells_access">
-
-    <a class="weui_cell" href="javascript:;">
-        <div class="weui_cell_hd">
-            <img src="" alt="icon" style="width:20px;margin-right:5px;display:block">
+<div class="weui-cells__title">带图标、说明的列表项</div>
+<div class="weui-cells">
+    <div class="weui-cell">
+        <div class="weui-cell__hd"><img src="..." alt="" style="width:20px;margin-right:5px;display:block"></div>
+        <div class="weui-cell__bd">
+            <p>标题文字</p>
         </div>
-        <div class="weui_cell_bd weui_cell_primary">
+        <div class="weui-cell__ft">说明文字</div>
+    </div>
+    <div class="weui-cell">
+        <div class="weui-cell__hd"><img src="..." alt="" style="width:20px;margin-right:5px;display:block"></div>
+        <div class="weui-cell__bd">
+            <p>标题文字</p>
+        </div>
+        <div class="weui-cell__ft">说明文字</div>
+    </div>
+</div>
+
+<div class="weui-cells__title">带跳转的列表项</div>
+<div class="weui-cells">
+    <a class="weui-cell weui-cell_access" href="javascript:;">
+        <div class="weui-cell__bd">
             <p>cell standard</p>
         </div>
-        <div class="weui_cell_ft">
-            说明文字
+        <div class="weui-cell__ft">
         </div>
     </a>
-    <a class="weui_cell" href="javascript:;">
-        <div class="weui_cell_hd">
-            <img src="" alt="icon" style="width:20px;margin-right:5px;display:block">
-        </div>
-        <div class="weui_cell_bd weui_cell_primary">
+    <a class="weui-cell weui-cell_access" href="javascript:;">
+        <div class="weui-cell__bd">
             <p>cell standard</p>
         </div>
-        <div class="weui_cell_ft">
-            说明文字
+        <div class="weui-cell__ft">
         </div>
+    </a>
+</div>
+
+<div class="weui-cells__title">带说明、跳转的列表项</div>
+<div class="weui-cells">
+    <a class="weui-cell weui-cell_access" href="javascript:;">
+        <div class="weui-cell__bd">
+            <p>cell standard</p>
+        </div>
+        <div class="weui-cell__ft">说明文字</div>
+    </a>
+    <a class="weui-cell weui-cell_access" href="javascript:;">
+        <div class="weui-cell__bd">
+            <p>cell standard</p>
+        </div>
+        <div class="weui-cell__ft">说明文字</div>
+    </a>
+
+</div>
+
+<div class="weui-cells__title">带图标、说明、跳转的列表项</div>
+<div class="weui-cells">
+
+    <a class="weui-cell weui-cell_access" href="javascript:;">
+        <div class="weui-cell__hd"><img src="..." alt="" style="width:20px;margin-right:5px;display:block"></div>
+        <div class="weui-cell__bd">
+            <p>cell standard</p>
+        </div>
+        <div class="weui-cell__ft">说明文字</div>
+    </a>
+    <a class="weui-cell weui-cell_access" href="javascript:;">
+        <div class="weui-cell__hd"><img src="..." alt="" style="width:20px;margin-right:5px;display:block"></div>
+        <div class="weui-cell__bd">
+            <p>cell standard</p>
+        </div>
+        <div class="weui-cell__ft">说明文字</div>
     </a>
 </div>
 ```
