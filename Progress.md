@@ -3,15 +3,34 @@ Progress，进度条，用于上传、下载等耗时并且需要显示进度的
 完整的进度条结构如下：
 
 ```html
-<div class="container">
-  <div class="weui_progress">
-      <div class="weui_progress_bar">
-          <div class="weui_progress_inner_bar" style="width: 50%;"></div>
-      </div>
-      <a href="javascript:;" class="weui_progress_opr">
-          <i class="weui_icon_cancel"></i>
-      </a>
-  </div>
+<div class="weui-progress">
+    <div class="weui-progress__bar">
+        <div class="weui-progress__inner-bar js_progress" style="width: 0%;"></div>
+    </div>
+    <a href="javascript:;" class="weui-progress__opr">
+        <i class="weui-icon-cancel"></i>
+    </a>
+</div>
+<br>
+<div class="weui-progress">
+    <div class="weui-progress__bar">
+        <div class="weui-progress__inner-bar js_progress" style="width: 50%;"></div>
+    </div>
+    <a href="javascript:;" class="weui-progress__opr">
+        <i class="weui-icon-cancel"></i>
+    </a>
+</div>
+<br>
+<div class="weui-progress">
+    <div class="weui-progress__bar">
+        <div class="weui-progress__inner-bar js_progress" style="width: 80%;"></div>
+    </div>
+    <a href="javascript:;" class="weui-progress__opr">
+        <i class="weui-icon-cancel"></i>
+    </a>
+</div>
+<div class="weui-btn-area">
+    <a href="javascript:;" class="weui-btn weui-btn_primary" id="btnStartProgress">上传</a>
 </div>
 ```
 
@@ -24,7 +43,7 @@ Progress，进度条，用于上传、下载等耗时并且需要显示进度的
 ```javascript
 $(function(){
     var progress = 0;
-    var $progress = $('.weui_progress_inner_bar');
+    var $progress = $('.weui-progress__inner-bar');
 
     function uploading(){
         $progress.width(++progress % 100 + '%');
