@@ -7,15 +7,13 @@ alert，警告弹框，功能类似于浏览器自带的 alert 弹框，用于�
 示例代码如下：
 
 ```html
-<div class="weui_dialog_alert">
-    <div class="weui_mask"></div>
-    <div class="weui_dialog">
-        <div class="weui_dialog_hd">
-          <strong class="weui_dialog_title">弹窗标题</strong>
-      </div>
-        <div class="weui_dialog_bd">弹窗内容，告知当前页面信息等</div>
-        <div class="weui_dialog_ft">
-            <a href="javascript:;" class="weui_btn_dialog primary">确定</a>
+<div style="display: none;">
+    <div class="weui-mask"></div>
+    <div class="weui-dialog">
+        <div class="weui-dialog__hd"><strong class="weui-dialog__title">弹窗标题</strong></div>
+        <div class="weui-dialog__bd">弹窗内容，告知当前页面信息等</div>
+        <div class="weui-dialog__ft">
+            <a href="javascript:;" class="weui-dialog__btn weui-dialog__btn_primary">确定</a>
         </div>
     </div>
 </div>
@@ -32,16 +30,14 @@ Confirm，确认弹框，功能类似于浏览器自带的 confirm 和 prompt �
 示例代码如下：
 
 ```html
-<div class="weui_dialog_confirm">
-    <div class="weui_mask"></div>
-    <div class="weui_dialog">
-        <div class="weui_dialog_hd">
-          <strong class="weui_dialog_title">弹窗标题</strong>
-        </div>
-        <div class="weui_dialog_bd">自定义弹窗内容<br>...</div>
-        <div class="weui_dialog_ft">
-            <a href="javascript:;" class="weui_btn_dialog default">取消</a>
-            <a href="javascript:;" class="weui_btn_dialog primary">确定</a>
+<div id="dialog1" style="display: none;">
+    <div class="weui-mask"></div>
+    <div class="weui-dialog">
+        <div class="weui-dialog__hd"><strong class="weui-dialog__title">弹窗标题</strong></div>
+        <div class="weui-dialog__bd">弹窗内容，告知当前状态、信息和解决方法，描述文字尽量控制在三行内</div>
+        <div class="weui-dialog__ft">
+            <a href="javascript:;" class="weui-dialog__btn weui-dialog__btn_default">辅助操作</a>
+            <a href="javascript:;" class="weui-dialog__btn weui-dialog__btn_primary">主操作</a>
         </div>
     </div>
 </div>
