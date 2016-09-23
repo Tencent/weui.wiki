@@ -1,6 +1,6 @@
-Panel`weui_panel`由head（可选）、body、foot（可选）三部分组成，主要承载了图文组合列表`weui_media_appmsg`、文字组合列表`weui_media_text`以及小图文组合列表`weui_media_text`。
+Panel`weui-panel`由head（可选）、body、foot（可选）三部分组成，主要承载了图文组合列表`weui-media_appmsg`、文字组合列表`weui-media-box_text`以及小图文组合列表`weui-media-box_small-appmsg`。
 
-body部分根据不同业务可自定义不同的内容。foot部分默认支持“查看更多”的样式，需要在`weui_panel`扩展一个`weui_panel_access`的类。
+body部分根据不同业务可自定义不同的内容。foot部分默认支持“查看更多”的样式，需要在`weui-panel`扩展一个`weui-panel_access`的类。
 
 ![Panel](https://cloud.githubusercontent.com/assets/4378939/13351269/78a62640-dcc0-11e5-9855-ee000778842c.png)
 
