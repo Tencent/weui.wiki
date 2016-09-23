@@ -7,26 +7,40 @@
 详细的代码结构如下：
 
 ```html
-<div class="weui_search_bar" id="search_bar">
-    <form class="weui_search_outer">
-        <div class="weui_search_inner">
-            <i class="weui_icon_search"></i>
-            <input type="search" class="weui_search_input" id="search_input" placeholder="搜索" required/>
-            <a href="javascript:" class="weui_icon_clear" id="search_clear"></a>
+<div class="weui-search-bar" id="search_bar">
+    <form class="weui-search-bar__form">
+        <div class="weui-search-bar__box">
+            <i class="weui-icon-search"></i>
+            <input type="search" class="weui-search-bar__input" id="search_input" placeholder="搜索" />
+            <a href="javascript:" class="weui-icon-clear" id="search_clear"></a>
         </div>
-        <label for="search_input" class="weui_search_text" id="search_text">
-            <i class="weui_icon_search"></i>
+        <label for="search_input" class="weui-search-bar__label" id="search_text">
+            <i class="weui-icon-search"></i>
             <span>搜索</span>
         </label>
     </form>
-    <a href="javascript:" class="weui_search_cancel" id="search_cancel">取消</a>
+    <a href="javascript:" class="weui-search-bar__cancel-btn" id="search_cancel">取消</a>
+</div>
+<div class="weui-cells weui-cells_access search_show" id="search_show">
+    <div class="weui-cell">
+        <div class="weui-cell__bd weui-cell_primary">
+            <p>实时搜索文本</p>
+        </div>
+    </div>
+    <div class="weui-cell">
+        <div class="weui-cell__bd weui-cell_primary">
+            <p>实时搜索文本</p>
+        </div>
+    </div>
+    <div class="weui-cell">
+        <div class="weui-cell__bd weui-cell_primary">
+            <p>实时搜索文本</p>
+        </div>
+    </div>
+    <div class="weui-cell">
+        <div class="weui-cell__bd weui-cell_primary">
+            <p>实时搜索文本</p>
+        </div>
+    </div>
 </div>
 ```
-
-`weui_search_cancel`和`weui_search_outer`是宽度自适应的，具体的文案可以根据需要确定。`weui_search_cancel`在搜索栏获得焦点的时候显示，在其他时间都是隐藏的。
-
-`weui_search_cancel`的显示和隐藏是通过在最顶层`weui_search_bar`添加/删除`weui_search_focusing`类来实现。
-
-`weui_search_bar`在需要展示实时搜索的场景下可以和[Cell](https://github.com/weui/weui/wiki/Cell)结合使用，在demo上有展示。
-
-**注意：** searchBar组件是从 v0.4.0 开始加入的，更旧的版本不包含该组件，请使用 v0.4.0 及以上版本的 WeUI。
