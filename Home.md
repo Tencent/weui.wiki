@@ -11,15 +11,21 @@ Welcome to the WeUI wiki!
 - [Button](https://github.com/weui/weui/wiki/Button)
 - [Cell](https://github.com/weui/weui/wiki/Cell)
 - [Dialog](https://github.com/weui/weui/wiki/Dialog)
-- [Form](https://github.com/weui/weui/wiki/Form)
+- [Flex](https://github.com/weui/weui/wiki/Flex)
+- [Footer](https://github.com/weui/weui/wiki/Footer)
+- [Gallery](https://github.com/weui/weui/wiki/Gallery)
 - [Grid](https://github.com/weui/weui/wiki/Grid)
+- [Loadmore](https://github.com/weui/weui/wiki/Loadmore)
+- [Input](https://github.com/weui/weui/wiki/Input)
 - [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
 - [Navbar](https://github.com/weui/weui/wiki/Navbar)
 - [Panel](https://github.com/weui/weui/wiki/Panel)
+- [Preview](https://github.com/weui/weui/wiki/Preview)
 - [Progress](https://github.com/weui/weui/wiki/Progress)
+- [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
 - [Tabbar](https://github.com/weui/weui/wiki/Tabbar)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
-- [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
+- [Uploader](https://github.com/weui/weui/wiki/Uploader)
 
 ### 开发
 
