@@ -3,20 +3,20 @@
 ![](/weui/weui/raw/master/dist/example/snapshot/grid.png)
 
 ```html
-<div class="weui_grids">
-    <a href="javascript:;" class="weui_grid">
-        <div class="weui_grid_icon">
+<div class="weui-grids">
+    <a href="javascript:;" class="weui-grid">
+        <div class="weui-grid__icon">
             <img src="./images/icon_nav_button.png" alt="">
         </div>
-        <p class="weui_grid_label">
+        <p class="weui-grid__label">
             Button
         </p>
     </a>
-    <a href="javascript:;" class="weui_grid">
-        <div class="weui_grid_icon">
+    <a href="javascript:;" class="weui-grid">
+        <div class="weui-grid__icon>
             <img src="./images/icon_nav_cell.png" alt="">
         </div>
-        <p class="weui_grid_label">
+        <p class="weui-grid__label">
             Cell
         </p>
     </a>
