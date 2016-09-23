@@ -7,87 +7,89 @@ body部分根据不同业务可自定义不同的内容。foot部分默认支持
 图文组合列表：包括封面图、标题与描述，封面图居左，与文字垂直居中对齐，示例代码如下：
 
 ```html
-<div class="weui_panel weui_panel_access">
-    <div class="weui_panel_hd">图文组合列表</div>
-    <div class="weui_panel_bd">
-        <a href="javascript:void(0);" class="weui_media_box weui_media_appmsg">
-            <div class="weui_media_hd">
-                <img class="weui_media_appmsg_thumb" src="" alt="">
+<div class="weui-panel weui-panel_access">
+    <div class="weui-panel__hd">图文组合列表</div>
+    <div class="weui-panel__bd">
+        <a href="javascript:void(0);" class="weui-media-box weui-media-box_appmsg">
+            <div class="weui-media__hd">
+                <img class="weui-media__thumb" src="..." alt="">
             </div>
-            <div class="weui_media_bd">
-                <h4 class="weui_media_title">标题一</h4>
-                <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
-            </div>
-        </a>
-        <a href="javascript:void(0);" class="weui_media_box weui_media_appmsg">
-            <div class="weui_media_hd">
-                <img class="weui_media_appmsg_thumb" src="" alt="">
-            </div>
-            <div class="weui_media_bd">
-                <h4 class="weui_media_title">标题二</h4>
-                <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+            <div class="weui-media__bd">
+                <h4 class="weui-media__title">标题一</h4>
+                <p class="weui-media__desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
             </div>
         </a>
+        <a href="javascript:void(0);" class="weui-media-box weui-media-box_appmsg">
+            <div class="weui-media__hd">
+                <img class="weui-media__thumb" src="..." alt="">
+            </div>
+            <div class="weui-media__bd">
+                <h4 class="weui-media__title">标题二</h4>
+                <p class="weui-media__desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+            </div>
+        </a>
     </div>
-    <a class="weui_panel_ft" href="javascript:void(0);">查看更多</a>
-</div>
-```
-
-文字列表：包括标题与描述，可附加相关信息，例如来源、日期等，示例代码如下：
-
-```html
-<div class="weui_panel weui_panel_access">
-    <div class="weui_panel_hd">文字组合列表</div>
-    <div class="weui_panel_bd">
-        <div class="weui_media_box weui_media_text">
-            <h4 class="weui_media_title">标题一</h4>
-            <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
-        </div>
-        <div class="weui_media_box weui_media_text">
-            <h4 class="weui_media_title">标题二</h4>
-            <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
-        </div>
-    </div>
-    <a href="javascript:void(0);" class="weui_panel_ft">查看更多</a>
-</div>
-```
-
-```html
-<div class="weui_panel">
-    <div class="weui_panel_hd">文字列表附来源</div>
-    <div class="weui_panel_bd">
-        <div class="weui_media_box weui_media_text">
-            <h4 class="weui_media_title">标题一</h4>
-            <p class="weui_media_desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
-            <ul class="weui_media_info">
-                <li class="weui_media_info_meta">文字来源</li>
-                <li class="weui_media_info_meta">时间</li>
-                <li class="weui_media_info_meta weui_media_info_meta_extra">其它信息</li>
-            </ul>
-        </div>
+    <div class="weui-panel__ft">
+        <a href="javascript:void(0);" class="weui-cell weui-cell_access weui-cell_link">
+            <div class="weui-cell__bd">查看更多</div>
+            <span class="weui-cell__ft"></span>
+        </a>    
     </div>
 </div>
-```
-
-小图文组合列表，示例代码如下：
-
-```html
-<div class="weui_panel">
-    <div class="weui_panel_hd">小图文组合列表</div>
-    <div class="weui_panel_bd">
-        <div class="weui_media_box weui_media_small_appmsg">
-            <div class="weui_cells weui_cells_access">
-                <a class="weui_cell" href="javascript:;">
-                    <div class="weui_cell_hd"><img src=""></div>
-                    <div class="weui_cell_bd weui_cell_primary">
+<div class="weui-panel weui-panel_access">
+    <div class="weui-panel__hd">文字组合列表</div>
+    <div class="weui-panel__bd">
+        <div class="weui-media-box weui-media-box_text">
+            <h4 class="weui-media__title">标题一</h4>
+            <p class="weui-media__desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+        </div>
+        <div class="weui-media-box weui-media-box_text">
+            <h4 class="weui-media__title">标题二</h4>
+            <p class="weui-media__desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+        </div>
+    </div>
+    <div class="weui-panel__ft">
+        <a href="javascript:void(0);" class="weui-cell weui-cell_access weui-cell_link">
+            <div class="weui-cell__bd">查看更多</div>
+            <span class="weui-cell__ft"></span>
+        </a>    
+    </div>
+</div>
+<div class="weui-panel">
+    <div class="weui-panel__hd">小图文组合列表</div>
+    <div class="weui-panel__bd">
+        <div class="weui-media-box weui-media-box_small-appmsg">
+            <div class="weui-cells">
+                <a class="weui-cell weui-cell_access" href="javascript:;">
+                    <div class="weui-cell__hd"><img src="..."></div>
+                    <div class="weui-cell__bd weui-cell_primary">
                         <p>文字标题</p>
                     </div>
-                    <span class="weui_cell_ft"></span>
+                    <span class="weui-cell__ft"></span>
+                </a>
+                <a class="weui-cell weui-cell_access" href="javascript:;">
+                    <div class="weui-cell__hd"><img src="..."></div>
+                    <div class="weui-cell__bd weui-cell_primary">
+                        <p>文字标题</p>
+                    </div>
+                    <span class="weui-cell__ft"></span>
                 </a>
             </div>
         </div>
     </div>
 </div>
+<div class="weui-panel">
+    <div class="weui-panel__hd">文字列表附来源</div>
+    <div class="weui-panel__bd">
+        <div class="weui-media-box weui-media-box_text">
+            <h4 class="weui-media__title">标题一</h4>
+            <p class="weui-media__desc">由各种物质组成的巨型球状天体，叫做星球。星球有一定的形状，有自己的运行轨道。</p>
+            <ul class="weui-media__info">
+                <li class="weui-media__info__meta">文字来源</li>
+                <li class="weui-media__info__meta">时间</li>
+                <li class="weui-media__info__meta weui-media__info__meta_extra">其它信息</li>
+            </ul>
+        </div>
+    </div>
+</div>
 ```
-
-注意： Panel 组件是从 v0.4.0 开始加入的，更旧的版本不包含该组件，请使用 v0.4.0 及以上版本的 WeUI。
