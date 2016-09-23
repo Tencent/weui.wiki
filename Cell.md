@@ -4,10 +4,6 @@
 
 `cell`由thumbnail`weui_cell_hd`、body`weui_cell_bd`、accessory`weui_cell_ft`三部分组成，`cell`采用自适应布局，在需要自适应的部分加上class`weui_cell_primary`即可：
 
-![](/weui/weui/raw/master/dist/example/snapshot/cell.png)
-
-带说明的列表项
-
 ```html
 <div class="weui-cells__title">带说明的列表项</div>
 <div class="weui-cells">
