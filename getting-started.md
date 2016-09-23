@@ -62,7 +62,7 @@ npm install --save weui
     </head>
     <body>
         <!-- 使用 -->
-        <a href="javascript:;" class="weui_btn weui_btn_primary">绿色按钮</a>
+        <a href="javascript:;" class="weui-btn weui-btn_primary">绿色按钮</a>
     </body>
 </html>
 ```
