@@ -1,24 +1,21 @@
 ## Icon
 
-![](/weui/weui/raw/master/dist/example/snapshot/icons.png)
+![](https://cloud.githubusercontent.com/assets/2395166/18786195/381c3588-81cf-11e6-8eb6-8401bd5090c3.jpg)
 ```html
-<i class="weui_icon_msg weui_icon_success"></i>
-<i class="weui_icon_msg weui_icon_info"></i>
-<i class="weui_icon_msg weui_icon_warn"></i>
-<i class="weui_icon_msg weui_icon_waiting"></i>
-<i class="weui_icon_safe weui_icon_safe_success"></i>
-<i class="weui_icon_safe weui_icon_safe_warn"></i>
+<i class="weui-icon-success weui-icon_msg"></i>
+<i class="weui-icon-info weui-icon_msg"></i>
+<i class="weui-icon-warn weui-icon_msg-primary"></i>
+<i class="weui-icon-warn weui-icon_msg"></i>
+<i class="weui-icon-waiting weui-icon_msg"></i>
 <div class="icon_sp_area">
-    <i class="weui_icon_success"></i>
-    <i class="weui_icon_success_circle"></i>
-    <i class="weui_icon_success_no_circle"></i>
-    <i class="weui_icon_info"></i>
-    <i class="weui_icon_waiting"></i>
-    <i class="weui_icon_waiting_circle"></i>
-    <i class="weui_icon_circle"></i>
-    <i class="weui_icon_warn"></i>
-    <i class="weui_icon_download"></i>
-    <i class="weui_icon_info_circle"></i>
-    <i class="weui_icon_cancel"></i>
+    <i class="weui-icon-success"></i>
+    <i class="weui-icon-success-no-circle"></i>
+    <i class="weui-icon-circle"></i>
+    <i class="weui-icon-warn"></i>
+    <i class="weui-icon-download"></i>
+    <i class="weui-icon-info-circle"></i>
+    <i class="weui-icon-cancel"></i>
+    <i class="weui-icon-search"></i>
+    <i class="weui-icon-clear"></i>
 </div>
 ```
