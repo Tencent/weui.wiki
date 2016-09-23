@@ -2,7 +2,7 @@ Navbar，顶部 tab，当需要在页面顶部展示 tab 导航时使用，用�
 
 ![image](https://cloud.githubusercontent.com/assets/4652816/13284130/41649ffc-db2d-11e5-8872-319be7424b34.png)
 
-`.weui_navbar` 通常作为 `.weui_tab` 子元素、`.weui_tab_bd` 的兄弟元素一起使用。结构为：
+`.weui-navbar` 通常作为 `.weui-tab` 子元素、`.weui-tab__bd` 的兄弟元素一起使用。结构为：
 
 ```html
 <div class="weui-tab">
