@@ -8,17 +8,20 @@
 ![](/weui/weui/raw/master/dist/example/snapshot/button.png)
 
 ```html
-<a href="javascript:;" class="weui_btn weui_btn_primary">按钮</a>
-<a href="javascript:;" class="weui_btn weui_btn_disabled weui_btn_primary">按钮</a>
-<a href="javascript:;" class="weui_btn weui_btn_warn">确认</a>
-<a href="javascript:;" class="weui_btn weui_btn_disabled weui_btn_warn">确认</a>
-<a href="javascript:;" class="weui_btn weui_btn_default">按钮</a>
-<a href="javascript:;" class="weui_btn weui_btn_disabled weui_btn_default">按钮</a>
-<div class="button_sp_area">
-    <a href="javascript:;" class="weui_btn weui_btn_plain_default">按钮</a>
-    <a href="javascript:;" class="weui_btn weui_btn_plain_primary">按钮</a>
+<a href="javascript:;" class="weui-btn weui-btn_primary">页面主操作 Normal</a>
+<a href="javascript:;" class="weui-btn weui-btn_disabled weui-btn_primary">页面主操作 Disabled</a>
+<a href="javascript:;" class="weui-btn weui-btn_default">页面次要操作 Normal</a>
+<a href="javascript:;" class="weui-btn weui-btn_disabled weui-btn_default">页面次要操作 Disabled</a>
+<a href="javascript:;" class="weui-btn weui-btn_warn">警告类操作 Normal</a>
+<a href="javascript:;" class="weui-btn weui-btn_disabled weui-btn_warn">警告类操作 Disabled</a>
 
-    <a href="javascript:;" class="weui_btn weui_btn_mini weui_btn_primary">按钮</a>
-    <a href="javascript:;" class="weui_btn weui_btn_mini weui_btn_default">按钮</a>
+<div class="button-sp-area">
+    <a href="javascript:;" class="weui-btn weui-btn_plain-default">按钮</a>
+    <a href="javascript:;" class="weui-btn weui-btn_plain-default weui-btn_plain-disabled">按钮</a>
+    <a href="javascript:;" class="weui-btn weui-btn_plain-primary">按钮</a>
+    <a href="javascript:;" class="weui-btn weui-btn_plain-primary weui-btn_plain-disabled">按钮</a>
+    <a href="javascript:;" class="weui-btn weui-btn_mini weui-btn_primary">按钮</a>
+    <a href="javascript:;" class="weui-btn weui-btn_mini weui-btn_default">按钮</a>
+    <a href="javascript:;" class="weui-btn weui-btn_mini weui-btn_warn">按钮</a>
 </div>
 ```
