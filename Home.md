@@ -4,7 +4,7 @@ Welcome to the WeUI wiki!
 
 [getting started](https://github.com/weui/weui/wiki/getting-started)
 
-[如何从0.4.3升级到1.0.0](https://github.com/weui/weui/wiki/%E5%A6%82%E4%BD%95%E5%88%87%E6%8D%A2%E5%88%B0%E6%96%B0%E7%89%88%E6%9C%AC%EF%BC%9F)
+[如何从0.4.3升级到1.0.0](https://github.com/weui/weui/wiki/%E5%9C%A81.0.0%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E4%B8%8A%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E6%94%B9%E5%8F%98)
 
 ### 组件列表
 
