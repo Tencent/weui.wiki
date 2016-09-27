@@ -70,6 +70,12 @@ Welcome to the WeUI wiki!
 
 #### WeUI
 
+##### v1.0.1
+
+https://res.wx.qq.com/open/libs/weui/1.0.1/weui.css
+
+https://res.wx.qq.com/open/libs/weui/1.0.1/weui.min.css
+
 ##### v1.0.0
 
 https://res.wx.qq.com/open/libs/weui/1.0.0/weui.css
