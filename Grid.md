@@ -13,7 +13,7 @@
         </p>
     </a>
     <a href="javascript:;" class="weui-grid">
-        <div class="weui-grid__icon>
+        <div class="weui-grid__icon">
             <img src="./images/icon_nav_cell.png" alt="">
         </div>
         <p class="weui-grid__label">
