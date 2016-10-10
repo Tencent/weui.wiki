@@ -70,32 +70,15 @@ Welcome to the WeUI wiki!
 
 #### WeUI
 
-##### v1.0.1
+##### v1.0.2
 
-https://res.wx.qq.com/open/libs/weui/1.0.1/weui.css
+https://res.wx.qq.com/open/libs/weui/1.0.2/weui.css
 
-https://res.wx.qq.com/open/libs/weui/1.0.1/weui.min.css
+https://res.wx.qq.com/open/libs/weui/1.0.2/weui.min.css
 
-##### v1.0.0
-
-https://res.wx.qq.com/open/libs/weui/1.0.0/weui.css
-
-https://res.wx.qq.com/open/libs/weui/1.0.0/weui.min.css
 
 ##### v0.4.3
 
 https://res.wx.qq.com/open/libs/weui/0.4.3/weui.css
 
 https://res.wx.qq.com/open/libs/weui/0.4.3/weui.min.css
-
-##### v0.4.2
-
-https://res.wx.qq.com/open/libs/weui/0.4.2/weui.css
-
-https://res.wx.qq.com/open/libs/weui/0.4.2/weui.min.css
-
-##### v0.4.1
-
-https://res.wx.qq.com/open/libs/weui/0.4.1/weui.css
-
-https://res.wx.qq.com/open/libs/weui/0.4.1/weui.min.css
