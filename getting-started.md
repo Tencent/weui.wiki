@@ -10,10 +10,10 @@ WeUI 是一套与微信原生 UI 一致的 UI 库，核心文件是 `weui.css`�
 
 |来源|地址|
 |---|----|
-| 微信官方| [//res.wx.qq.com/open/libs/weui/1.0.0/weui.css](//res.wx.qq.com/open/libs/weui/1.0.0/weui.css) |
-| 微信官方| [//res.wx.qq.com/open/libs/weui/0.4.2/weui.css](//res.wx.qq.com/open/libs/weui/0.4.2/weui.css) |
-|BootCDN| [//cdn.bootcss.com/weui/0.4.2/style/weui.css](//cdn.bootcss.com/weui/0.4.2/style/weui.css)|
-|cdnjs|[//cdnjs.cloudflare.com/ajax/libs/weui/0.4.2/style/weui.css](//cdnjs.cloudflare.com/ajax/libs/weui/0.4.2/style/weui.css)|
+| 微信官方| [//res.wx.qq.com/open/libs/weui/1.0.2/weui.css](//res.wx.qq.com/open/libs/weui/1.0.2/weui.css) |
+| 微信官方| [//res.wx.qq.com/open/libs/weui/0.4.3/weui.css](//res.wx.qq.com/open/libs/weui/0.4.3/weui.css) |
+|BootCDN| [//cdn.bootcss.com/weui/0.4.3/style/weui.css](//cdn.bootcss.com/weui/0.4.3/style/weui.css)|
+|cdnjs|[//cdnjs.cloudflare.com/ajax/libs/weui/0.4.3/style/weui.css](//cdnjs.cloudflare.com/ajax/libs/weui/0.4.3/style/weui.css)|
 
 其中，1.0.0是目前 WeUI 最新的版本号，代码命名有较大的改变，因此保留0.4.2的CDN。
 
