@@ -67,4 +67,4 @@ npm install --save weui
 </html>
 ```
 
-更多的上手示例，请参考 http://codepen.io/progrape/pens/tags/2/?selected_tag=weui
+更多的上手示例，请参考 http://weui.io/
