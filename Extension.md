@@ -1,6 +1,7 @@
 ### 第三方扩展
 
 - [airyland/vux](https://github.com/airyland/vux)
+- [pengtikui/weui-extension](https://github.com/pengtikui/weui-extension)
 - [kevyu/weui-sass](https://github.com/kevyu/weui-sass)
 - [Eric-Guo/weui-rails](https://github.com/Eric-Guo/weui-rails)(Using kevyu/weui-sass)
 - [n7best/react-weui](https://github.com/n7best/react-weui)
