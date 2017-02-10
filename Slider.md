@@ -22,3 +22,5 @@ slider，滑块
     <div class="weui-slider-box__value">50</div>
 </div>
 ```
+
+js的配合用法请看：https://weui.io/#slider
