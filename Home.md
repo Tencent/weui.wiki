@@ -25,6 +25,7 @@ Welcome to the WeUI wiki!
 - [Preview](https://github.com/weui/weui/wiki/Preview)
 - [Progress](https://github.com/weui/weui/wiki/Progress)
 - [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
+- [Slider](https://github.com/weui/weui/wiki/Slider)
 - [Tabbar](https://github.com/weui/weui/wiki/Tabbar)
 - [Toast](https://github.com/weui/weui/wiki/Toast)
 - [Uploader](https://github.com/weui/weui/wiki/Uploader)
