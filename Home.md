@@ -23,6 +23,7 @@ Welcome to the WeUI wiki!
 - [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
 - [Navbar](https://github.com/weui/weui/wiki/Navbar)
 - [Panel](https://github.com/weui/weui/wiki/Panel)
+- [Picker](https://github.com/weui/weui/wiki/Picker)
 - [Preview](https://github.com/weui/weui/wiki/Preview)
 - [Progress](https://github.com/weui/weui/wiki/Progress)
 - [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
