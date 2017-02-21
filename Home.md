@@ -61,9 +61,6 @@ Welcome to the WeUI wiki!
 
 [微信 Web开发者工具](http://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1455784140)
 
-### 微信用户属性
-
-[微信用户属性](https://github.com/weui/weui/wiki/%E5%BE%AE%E4%BF%A1%E7%94%A8%E6%88%B7%E5%B1%9E%E6%80%A7)
 
 ### FAQ
 
