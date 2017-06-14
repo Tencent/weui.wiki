@@ -2,39 +2,39 @@ Welcome to the WeUI wiki!
 
 ### 快速上手
 
-[getting started](https://github.com/weui/weui/wiki/getting-started)
+[getting started](https://github.com/Tencent/weui/wiki/getting-started)
 
-[在1.0.0在代码层面上做了哪些改变](https://github.com/weui/weui/wiki/%E5%9C%A81.0.0%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E4%B8%8A%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E6%94%B9%E5%8F%98)
+[在1.0.0在代码层面上做了哪些改变](https://github.com/Tencent/weui/wiki/%E5%9C%A81.0.0%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E4%B8%8A%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E6%94%B9%E5%8F%98)
 
 ### 组件列表
 
-- [ActionSheet](https://github.com/weui/weui/wiki/ActionSheet)
-- [Article](https://github.com/weui/weui/wiki/Article)
-- [Badge](https://github.com/weui/weui/wiki/Badge)
-- [Button](https://github.com/weui/weui/wiki/Button)
-- [Cell](https://github.com/weui/weui/wiki/Cell)
-- [Dialog](https://github.com/weui/weui/wiki/Dialog)
-- [Flex](https://github.com/weui/weui/wiki/Flex)
-- [Footer](https://github.com/weui/weui/wiki/Footer)
-- [Gallery](https://github.com/weui/weui/wiki/Gallery)
-- [Grid](https://github.com/weui/weui/wiki/Grid)
-- [Loadmore](https://github.com/weui/weui/wiki/Loadmore)
-- [Input](https://github.com/weui/weui/wiki/Input)
-- [Msg Page](https://github.com/weui/weui/wiki/Msg-Page)
-- [Navbar](https://github.com/weui/weui/wiki/Navbar)
-- [Panel](https://github.com/weui/weui/wiki/Panel)
-- [Picker](https://github.com/weui/weui/wiki/Picker)
-- [Preview](https://github.com/weui/weui/wiki/Preview)
-- [Progress](https://github.com/weui/weui/wiki/Progress)
-- [SearchBar](https://github.com/weui/weui/wiki/SearchBar)
-- [Slider](https://github.com/weui/weui/wiki/Slider)
-- [Tabbar](https://github.com/weui/weui/wiki/Tabbar)
-- [Toast](https://github.com/weui/weui/wiki/Toast)
-- [Uploader](https://github.com/weui/weui/wiki/Uploader)
+- [ActionSheet](https://github.com/Tencent/weui/wiki/ActionSheet)
+- [Article](https://github.com/Tencent/weui/wiki/Article)
+- [Badge](https://github.com/Tencent/weui/wiki/Badge)
+- [Button](https://github.com/Tencent/weui/wiki/Button)
+- [Cell](https://github.com/Tencent/weui/wiki/Cell)
+- [Dialog](https://github.com/Tencent/weui/wiki/Dialog)
+- [Flex](https://github.com/Tencent/weui/wiki/Flex)
+- [Footer](https://github.com/Tencent/weui/wiki/Footer)
+- [Gallery](https://github.com/Tencent/weui/wiki/Gallery)
+- [Grid](https://github.com/Tencent/weui/wiki/Grid)
+- [Loadmore](https://github.com/Tencent/weui/wiki/Loadmore)
+- [Input](https://github.com/Tencent/weui/wiki/Input)
+- [Msg Page](https://github.com/Tencent/weui/wiki/Msg-Page)
+- [Navbar](https://github.com/Tencent/weui/wiki/Navbar)
+- [Panel](https://github.com/Tencent/weui/wiki/Panel)
+- [Picker](https://github.com/Tencent/weui/wiki/Picker)
+- [Preview](https://github.com/Tencent/weui/wiki/Preview)
+- [Progress](https://github.com/Tencent/weui/wiki/Progress)
+- [SearchBar](https://github.com/Tencent/weui/wiki/SearchBar)
+- [Slider](https://github.com/Tencent/weui/wiki/Slider)
+- [Tabbar](https://github.com/Tencent/weui/wiki/Tabbar)
+- [Toast](https://github.com/Tencent/weui/wiki/Toast)
+- [Uploader](https://github.com/Tencent/weui/wiki/Uploader)
 
 ### 开发
 
-[运行项目](https://github.com/weui/weui/wiki/Develop)
+[运行项目](https://github.com/Tencent/weui/wiki/Develop)
 
 ### vConsole 调试工具
 
@@ -42,11 +42,11 @@ Welcome to the WeUI wiki!
 
 ### 第三方扩展
 
-[第三方扩展](https://github.com/weui/weui/wiki/Extension)
+[第三方扩展](https://github.com/Tencent/weui/wiki/Extension)
 
 ### 案例
 
-[诗词文学](https://github.com/weui/weui/wiki/Cases#%E8%AF%97%E8%AF%8D%E6%96%87%E5%AD%A6)
+[诗词文学](https://github.com/Tencent/weui/wiki/Cases#%E8%AF%97%E8%AF%8D%E6%96%87%E5%AD%A6)
 
 [TODO](https://github.com/progrape/todo)
 
@@ -64,7 +64,7 @@ Welcome to the WeUI wiki!
 
 ### FAQ
 
-[FAQ](https://github.com/weui/weui/wiki/FAQ)
+[FAQ](https://github.com/Tencent/weui/wiki/FAQ)
 
 ### CDN
 
