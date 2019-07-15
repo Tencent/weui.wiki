@@ -32,4 +32,4 @@
 ```
 
 预览效果如下：
-![image](https://user-images.githubusercontent.com/4378939/61208942-189ebf80-a72b-11e9-9470-1a719c4ce0d7.jpeg)
+![image](https://user-images.githubusercontent.com/4378939/61209312-f6f20800-a72b-11e9-93ef-b86940501ce3.png)
