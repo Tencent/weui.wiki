@@ -18,6 +18,7 @@ Welcome to the WeUI wiki!
 - [Footer](https://github.com/Tencent/weui/wiki/Footer)
 - [Gallery](https://github.com/Tencent/weui/wiki/Gallery)
 - [Grid](https://github.com/Tencent/weui/wiki/Grid)
+- [Halfscreen Dialog](https://github.com/Tencent/weui/wiki/Halfscreen-Dialog)
 - [Loadmore](https://github.com/Tencent/weui/wiki/Loadmore)
 - [Input](https://github.com/Tencent/weui/wiki/Input)
 - [Msg Page](https://github.com/Tencent/weui/wiki/Msg-Page)
@@ -69,11 +70,11 @@ Welcome to the WeUI wiki!
 ### CDN
 
 #### WeUI
-##### v2.0.0
+##### v2.0.1
 
-https://res.wx.qq.com/open/libs/weui/2.0.0/weui.css
+https://res.wx.qq.com/open/libs/weui/2.0.1/weui.css
 
-https://res.wx.qq.com/open/libs/weui/2.0.0/weui.min.css
+https://res.wx.qq.com/open/libs/weui/2.0.1/weui.min.css
 
 
 ##### v1.1.3
