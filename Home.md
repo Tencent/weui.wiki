@@ -23,6 +23,8 @@ Welcome to the WeUI wiki!
 [预览](https://weui.io/#flex) [代码](https://github.com/Tencent/weui/blob/master/src/example/fragment/flex.html)
 - footer
 [预览](https://weui.io/#footer) [代码](https://github.com/Tencent/weui/blob/master/src/example/fragment/footer.html)
+- form
+[预览](https://weui.io/#form) [代码](https://github.com/Tencent/weui/blob/master/src/example/fragment/form.html)
 - gallery
 [预览](https://weui.io/#gallery) [代码](https://github.com/Tencent/weui/blob/master/src/example/fragment/gallery.html)
 - grid
@@ -31,8 +33,6 @@ Welcome to the WeUI wiki!
 [预览](https://weui.io/#half-screen-dialog) [代码](https://github.com/Tencent/weui/blob/master/src/example/fragment/half-screen-dialog.html)
 - icons
 [预览](https://weui.io/#icons) [代码](https://github.com/Tencent/weui/blob/master/src/example/fragment/icons.html)
-- input
-[预览](https://weui.io/#input) [代码](https://github.com/Tencent/weui/blob/master/src/example/fragment/input.html)
 - list
 [预览](https://weui.io/#list) [代码](https://github.com/Tencent/weui/blob/master/src/example/fragment/list.html)
 - loadmore
@@ -104,11 +104,11 @@ Welcome to the WeUI wiki!
 ### CDN
 
 #### WeUI
-##### v2.0.1
+##### v2.1.2
 
-https://res.wx.qq.com/open/libs/weui/2.0.1/weui.css
+https://res.wx.qq.com/open/libs/weui/2.1.2/weui.css
 
-https://res.wx.qq.com/open/libs/weui/2.0.1/weui.min.css
+https://res.wx.qq.com/open/libs/weui/2.1.2/weui.min.css
 
 
 ##### v1.1.3
