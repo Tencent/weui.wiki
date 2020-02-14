@@ -6,6 +6,31 @@ Welcome to the WeUI wiki!
 
 [在1.0.0在代码层面上做了哪些改变](https://github.com/Tencent/weui/wiki/%E5%9C%A81.0.0%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E4%B8%8A%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E6%94%B9%E5%8F%98)
 
+
+### CDN
+
+#### WeUI
+##### v2.1.4
+
+https://res.wx.qq.com/open/libs/weui/2.1.4/weui.css
+
+https://res.wx.qq.com/open/libs/weui/2.1.4/weui.min.css
+
+
+##### v1.1.3
+
+https://res.wx.qq.com/open/libs/weui/1.1.3/weui.css
+
+https://res.wx.qq.com/open/libs/weui/1.1.3/weui.min.css
+
+
+##### v0.4.3
+
+https://res.wx.qq.com/open/libs/weui/0.4.3/weui.css
+
+https://res.wx.qq.com/open/libs/weui/0.4.3/weui.min.css
+
+
 ### 组件列表
 所有组件的预览页：https://weui.io
 
@@ -100,26 +125,3 @@ Welcome to the WeUI wiki!
 ### FAQ
 
 [FAQ](https://github.com/Tencent/weui/wiki/FAQ)
-
-### CDN
-
-#### WeUI
-##### v2.1.4
-
-https://res.wx.qq.com/open/libs/weui/2.1.4/weui.css
-
-https://res.wx.qq.com/open/libs/weui/2.1.4/weui.min.css
-
-
-##### v1.1.3
-
-https://res.wx.qq.com/open/libs/weui/1.1.3/weui.css
-
-https://res.wx.qq.com/open/libs/weui/1.1.3/weui.min.css
-
-
-##### v0.4.3
-
-https://res.wx.qq.com/open/libs/weui/0.4.3/weui.css
-
-https://res.wx.qq.com/open/libs/weui/0.4.3/weui.min.css
