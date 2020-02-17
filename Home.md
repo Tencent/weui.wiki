@@ -7,6 +7,10 @@ Welcome to the WeUI wiki!
 [在1.0.0在代码层面上做了哪些改变](https://github.com/Tencent/weui/wiki/%E5%9C%A81.0.0%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E4%B8%8A%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E6%94%B9%E5%8F%98)
 
 
+### DarkMode 黑暗模式
+`WeUI v2.2.0` 增加了对黑暗模式对支持。默认跟随系统，可在`body`添加属性`data-weui-theme`来控制，值为`light`/`dark`。
+
+
 ### CDN
 
 #### WeUI
