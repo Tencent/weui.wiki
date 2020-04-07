@@ -60,8 +60,24 @@ https://res.wx.qq.com/open/libs/weui/0.4.3/weui.min.css
 [预览](https://weui.io/#flex) [代码](https://github.com/Tencent/weui/blob/master/src/example/flex/flex.html)
 - footer
 [预览](https://weui.io/#footer) [代码](https://github.com/Tencent/weui/blob/master/src/example/footer/footer.html)
-- form
-[预览](https://weui.io/#form) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form.html)
+- form 表单结构
+[预览](https://weui.io/#form_page) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form_page.html)
+- form 输入框状态
+[预览](https://weui.io/#form_input_status) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form_input_status.html)
+- form 验证码
+[预览](https://weui.io/#form_vcode) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form_vcode.html)
+- form 复选框
+[预览](https://weui.io/#form_checkbox) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form_checkbox.html)
+- form 单选框
+[预览](https://weui.io/#form_radio) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form_radio.html)
+- form 开关
+[预览](https://weui.io/#form_switch) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form_switch.html)
+- form 原生选择框
+[预览](https://weui.io/#form_select) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form_select.html)
+- form 模拟选择框
+[预览](https://weui.io/#form_select_primary) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form_select_primary.html)
+- form 文本域
+[预览](https://weui.io/#form_textarea) [代码](https://github.com/Tencent/weui/blob/master/src/example/form/form_textarea.html)
 - gallery
 [预览](https://weui.io/#gallery) [代码](https://github.com/Tencent/weui/blob/master/src/example/gallery/gallery.html)
 - grid
@@ -74,14 +90,10 @@ https://res.wx.qq.com/open/libs/weui/0.4.3/weui.min.css
 [预览](https://weui.io/#list) [代码](https://github.com/Tencent/weui/blob/master/src/example/list/list.html)
 - loadmore
 [预览](https://weui.io/#loadmore) [代码](https://github.com/Tencent/weui/blob/master/src/example/loadmore/loadmore.html)
-- msg_success
-[预览](https://weui.io/#msg_success) [代码](https://github.com/Tencent/weui/blob/master/src/example/msg_success/msg_success.html)
-- msg_text
-[预览](https://weui.io/#msg_text) [代码](https://github.com/Tencent/weui/blob/master/src/example/msg_text/msg_text.html)
-- msg_text_primary
-[预览](https://weui.io/#msg_text_primary) [代码](https://github.com/Tencent/weui/blob/master/src/example/msg_text_primary/msg_text_primary.html)
-- msg_warn
-[预览](https://weui.io/#msg_warn) [代码](https://github.com/Tencent/weui/blob/master/src/example/msg_warn/msg_warn.html)
+- msg 成功页
+[预览](https://weui.io/#msg_success) [代码](https://github.com/Tencent/weui/blob/master/src/example/msg/msg_success.html)
+- msg 失败页
+[预览](https://weui.io/#msg_warn) [代码](https://github.com/Tencent/weui/blob/master/src/example/msg/msg_warn.html)
 - navbar
 [预览](https://weui.io/#navbar) [代码](https://github.com/Tencent/weui/blob/master/src/example/navbar/navbar.html)
 - panel
@@ -102,7 +114,6 @@ https://res.wx.qq.com/open/libs/weui/0.4.3/weui.min.css
 [预览](https://weui.io/#toast) [代码](https://github.com/Tencent/weui/blob/master/src/example/toast/toast.html)
 - uploader
 [预览](https://weui.io/#uploader) [代码](https://github.com/Tencent/weui/blob/master/src/example/uploader/uploader.html)
-
 
 ### 开发
 
