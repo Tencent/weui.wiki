@@ -118,6 +118,6 @@ https://res.wx.qq.com/open/libs/weui/0.4.3/weui.min.css
 
 [第三方扩展](https://github.com/Tencent/weui/wiki/Extension)
 
-### VS 1.0.0
+### v0.4 VS v1.0
 [1.0.0在代码层面上做了哪些改变
 ](https://github.com/Tencent/weui/wiki/VS-v1.0.0)
