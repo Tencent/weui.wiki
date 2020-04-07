@@ -2,7 +2,7 @@ Welcome to the WeUI wiki!
 
 ### 快速上手
 
-[getting started](https://github.com/Tencent/weui/wiki/getting-started)
+[Getting Started](https://github.com/Tencent/weui/wiki/getting-started)
 
 
 ### CDN
