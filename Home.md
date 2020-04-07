@@ -4,7 +4,6 @@ Welcome to the WeUI wiki!
 
 [getting started](https://github.com/Tencent/weui/wiki/getting-started)
 
-[在1.0.0在代码层面上做了哪些改变](https://github.com/Tencent/weui/wiki/%E5%9C%A81.0.0%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E4%B8%8A%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E6%94%B9%E5%8F%98)
 
 ### CDN
 
@@ -115,36 +114,9 @@ https://res.wx.qq.com/open/libs/weui/0.4.3/weui.min.css
 - uploader
 [预览](https://weui.io/#uploader) [代码](https://github.com/Tencent/weui/blob/master/src/example/uploader/uploader.html)
 
-### 开发
-
-[运行项目](https://github.com/Tencent/weui/wiki/Develop)
-
-### vConsole 调试工具
-
-[vConsole](https://github.com/WechatFE/vConsole)
-
 ### 第三方扩展
 
 [第三方扩展](https://github.com/Tencent/weui/wiki/Extension)
 
-### 案例
-
-[诗词文学](https://github.com/Tencent/weui/wiki/Cases#%E8%AF%97%E8%AF%8D%E6%96%87%E5%AD%A6)
-
-[TODO](https://github.com/progrape/todo)
-
-[https://weui.io/example](https://weui.io/example)
-
-
-### 微信 JSSDK
-
-[微信 JS-SDK 说明文档](http://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1421141115&token=&lang=zh_CN)
-
-### 微信 Web开发者工具
-
-[微信 Web开发者工具](http://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1455784140)
-
-
-### FAQ
-
-[FAQ](https://github.com/Tencent/weui/wiki/FAQ)
+### VS 1.0.0
+(https://github.com/Tencent/weui/wiki/%E5%9C%A81.0.0%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E4%B8%8A%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E6%94%B9%E5%8F%98)
