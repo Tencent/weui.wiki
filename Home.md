@@ -7,11 +7,11 @@ Welcome to the WeUI wiki!
 
 ### CDN
 
-##### v2.3.0 支持黑暗模式 [组件一览](https://weui.io/)
+##### v2.4.0 [组件一览](https://weui.io/)
 
-https://res.wx.qq.com/open/libs/weui/2.3.0/weui.css
+https://res.wx.qq.com/open/libs/weui/2.4.0/weui.css
 
-https://res.wx.qq.com/open/libs/weui/2.3.0/weui.min.css
+https://res.wx.qq.com/open/libs/weui/2.4.0/weui.min.css
 
 ##### v1.1.3 采用了BEM命名方式 [组件一览](https://weui.io/1.x/)
 
