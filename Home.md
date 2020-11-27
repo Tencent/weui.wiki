@@ -7,9 +7,9 @@ Welcome to the WeUI wiki!
 
 ### CDN
 
-##### v2.4.1 [组件一览](https://weui.io/)
+##### v2.4.2 [组件一览](https://weui.io/)
 
-https://res.wx.qq.com/open/libs/weui/2.4.1/weui.css
+https://res.wx.qq.com/open/libs/weui/2.4.2/weui.css
 
 https://res.wx.qq.com/open/libs/weui/2.4.1/weui.min.css
 
