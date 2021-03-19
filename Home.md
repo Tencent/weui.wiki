@@ -43,9 +43,7 @@ https://res.wx.qq.com/open/libs/weui/0.4.3/weui.min.css
     ...
 </body>
 ```
-目前提供的色值如下：
 
-![image](https://user-images.githubusercontent.com/2395166/74636174-6d635680-51a2-11ea-9c06-cb19f60505de.png)
 
 
 
