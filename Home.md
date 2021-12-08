@@ -9,9 +9,9 @@ Welcome to the WeUI wiki!
 
 ##### v2.5.0 [组件一览](https://weui.io/)
 
-https://res.wx.qq.com/t/wx_fed/weui-source/res/2.5.2/weui.css
+https://res.wx.qq.com/t/wx_fed/weui-source/res/2.5.3/weui.css
 
-https://res.wx.qq.com/t/wx_fed/weui-source/res/2.5.2/weui.min.css
+https://res.wx.qq.com/t/wx_fed/weui-source/res/2.5.3/weui.min.css
 
 ##### v1.1.3 采用了BEM命名方式 [组件一览](https://weui.io/1.x/)
 
