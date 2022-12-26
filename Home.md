@@ -7,11 +7,11 @@ Welcome to the WeUI wiki!
 
 ### CDN
 
-##### v2.5.11 [组件一览](https://weui.io/)
+##### v2.5.15 [组件一览](https://weui.io/)
 
-https://res.wx.qq.com/t/wx_fed/weui-source/res/2.5.14/weui.css
+https://res.wx.qq.com/t/wx_fed/weui-source/res/2.5.15/weui.css
 
-https://res.wx.qq.com/t/wx_fed/weui-source/res/2.5.14/weui.min.css
+https://res.wx.qq.com/t/wx_fed/weui-source/res/2.5.15/weui.min.css
 
 ##### v1.1.3 采用了BEM命名方式 [组件一览](https://weui.io/1.x/)
 
